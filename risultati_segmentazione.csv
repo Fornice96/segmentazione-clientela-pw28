@@ -1,0 +1,501 @@
+id_cliente,frequenza,spesa_media,giorni_ultima,categoria_preferita,cluster,segmento
+C0001,10,51.1,82,Assistenza tecnica,2,A rischio di abbandono
+C0002,8,35.76,33,Consegne a domicilio,1,Regolari
+C0003,1,21.33,118,Pulizie domestiche,3,Occasionali basso valore
+C0004,6,55.45,155,Pulizie domestiche,2,A rischio di abbandono
+C0005,19,57.53,14,Benessere e cura persona,0,Fedeli alto valore
+C0006,1,24.82,36,Consegne a domicilio,3,Occasionali basso valore
+C0007,6,31.97,121,Benessere e cura persona,2,A rischio di abbandono
+C0008,12,55.22,106,Consegne a domicilio,2,A rischio di abbandono
+C0009,17,61.59,12,Assistenza tecnica,0,Fedeli alto valore
+C0010,8,48.33,17,Consegne a domicilio,1,Regolari
+C0011,9,36.49,17,Benessere e cura persona,1,Regolari
+C0012,1,13.56,115,Benessere e cura persona,3,Occasionali basso valore
+C0013,7,66.85,155,Pulizie domestiche,2,A rischio di abbandono
+C0014,7,53.1,109,Assistenza tecnica,2,A rischio di abbandono
+C0015,7,34.47,12,Pulizie domestiche,1,Regolari
+C0016,5,47.1,33,Consegne a domicilio,1,Regolari
+C0017,3,16.27,1,Pulizie domestiche,4,Nuovi clienti
+C0018,14,88.71,2,Assistenza tecnica,0,Fedeli alto valore
+C0019,6,48.09,131,Consegne a domicilio,2,A rischio di abbandono
+C0020,8,57.95,75,Benessere e cura persona,2,A rischio di abbandono
+C0021,8,53.56,139,Assistenza tecnica,2,A rischio di abbandono
+C0022,7,35.97,31,Benessere e cura persona,1,Regolari
+C0023,1,13.56,37,Benessere e cura persona,3,Occasionali basso valore
+C0024,2,14.17,73,Consegne a domicilio,3,Occasionali basso valore
+C0025,8,48.08,131,Consegne a domicilio,2,A rischio di abbandono
+C0026,8,30.41,33,Pulizie domestiche,1,Regolari
+C0027,9,34.8,21,Benessere e cura persona,1,Regolari
+C0028,20,103.72,10,Benessere e cura persona,0,Fedeli alto valore
+C0029,17,48.85,5,Benessere e cura persona,0,Fedeli alto valore
+C0030,5,58.57,167,Assistenza tecnica,2,A rischio di abbandono
+C0031,5,39.95,167,Benessere e cura persona,2,A rischio di abbandono
+C0032,1,19.25,97,Assistenza tecnica,3,Occasionali basso valore
+C0033,5,31.75,20,Consegne a domicilio,1,Regolari
+C0034,10,43.93,29,Benessere e cura persona,1,Regolari
+C0035,9,37.38,25,Consegne a domicilio,1,Regolari
+C0036,7,46.33,7,Benessere e cura persona,1,Regolari
+C0037,17,59.72,15,Pulizie domestiche,0,Fedeli alto valore
+C0038,8,30.61,6,Assistenza tecnica,1,Regolari
+C0039,6,31.74,17,Pulizie domestiche,1,Regolari
+C0040,6,67.41,150,Benessere e cura persona,2,A rischio di abbandono
+C0041,8,44.15,13,Pulizie domestiche,1,Regolari
+C0042,1,15.94,100,Consegne a domicilio,3,Occasionali basso valore
+C0043,5,21.05,122,Benessere e cura persona,3,Occasionali basso valore
+C0044,7,26.51,15,Consegne a domicilio,1,Regolari
+C0045,2,17.05,118,Pulizie domestiche,3,Occasionali basso valore
+C0046,8,32.07,88,Benessere e cura persona,2,A rischio di abbandono
+C0047,12,43.38,29,Pulizie domestiche,1,Regolari
+C0048,9,28.15,17,Consegne a domicilio,1,Regolari
+C0049,6,72.17,104,Consegne a domicilio,2,A rischio di abbandono
+C0050,13,93.81,3,Pulizie domestiche,0,Fedeli alto valore
+C0051,6,43.42,32,Consegne a domicilio,1,Regolari
+C0052,11,84.74,6,Consegne a domicilio,0,Fedeli alto valore
+C0053,6,49.02,109,Consegne a domicilio,2,A rischio di abbandono
+C0054,8,43.73,93,Assistenza tecnica,2,A rischio di abbandono
+C0055,9,53.27,72,Consegne a domicilio,2,A rischio di abbandono
+C0056,9,54.19,100,Benessere e cura persona,2,A rischio di abbandono
+C0057,9,45.36,12,Assistenza tecnica,1,Regolari
+C0058,3,52.5,16,Benessere e cura persona,4,Nuovi clienti
+C0059,14,78.47,8,Assistenza tecnica,0,Fedeli alto valore
+C0060,20,78.12,3,Benessere e cura persona,0,Fedeli alto valore
+C0061,8,47.05,84,Benessere e cura persona,2,A rischio di abbandono
+C0062,6,35.74,6,Pulizie domestiche,1,Regolari
+C0063,1,34.02,6,Consegne a domicilio,4,Nuovi clienti
+C0064,7,37.63,122,Consegne a domicilio,2,A rischio di abbandono
+C0065,9,38.29,115,Consegne a domicilio,2,A rischio di abbandono
+C0066,2,52.77,5,Pulizie domestiche,4,Nuovi clienti
+C0067,3,32.58,4,Consegne a domicilio,4,Nuovi clienti
+C0068,6,29.49,5,Consegne a domicilio,1,Regolari
+C0069,15,69.67,8,Pulizie domestiche,0,Fedeli alto valore
+C0070,3,30.03,13,Assistenza tecnica,4,Nuovi clienti
+C0071,11,44.26,12,Pulizie domestiche,1,Regolari
+C0072,6,45.58,33,Pulizie domestiche,1,Regolari
+C0073,3,17.06,36,Pulizie domestiche,3,Occasionali basso valore
+C0074,10,48.46,33,Pulizie domestiche,1,Regolari
+C0075,9,100.03,2,Assistenza tecnica,0,Fedeli alto valore
+C0076,4,42.79,22,Benessere e cura persona,1,Regolari
+C0077,12,46.13,32,Benessere e cura persona,1,Regolari
+C0078,7,46.41,148,Assistenza tecnica,2,A rischio di abbandono
+C0079,4,66.42,2,Benessere e cura persona,4,Nuovi clienti
+C0080,9,57.68,106,Assistenza tecnica,2,A rischio di abbandono
+C0081,9,57.62,134,Pulizie domestiche,2,A rischio di abbandono
+C0082,9,27.73,14,Pulizie domestiche,1,Regolari
+C0083,6,34.64,155,Assistenza tecnica,2,A rischio di abbandono
+C0084,20,88.83,11,Assistenza tecnica,0,Fedeli alto valore
+C0085,16,88.04,11,Pulizie domestiche,0,Fedeli alto valore
+C0086,16,65.46,11,Pulizie domestiche,0,Fedeli alto valore
+C0087,7,71.57,128,Pulizie domestiche,2,A rischio di abbandono
+C0088,8,42.35,23,Consegne a domicilio,1,Regolari
+C0089,13,82.73,11,Assistenza tecnica,0,Fedeli alto valore
+C0090,3,49.7,2,Benessere e cura persona,4,Nuovi clienti
+C0091,16,99.94,3,Benessere e cura persona,0,Fedeli alto valore
+C0092,7,39.86,93,Assistenza tecnica,2,A rischio di abbandono
+C0093,9,45.03,21,Consegne a domicilio,1,Regolari
+C0094,8,32.05,27,Consegne a domicilio,1,Regolari
+C0095,8,40.38,6,Consegne a domicilio,1,Regolari
+C0096,6,42.46,150,Benessere e cura persona,2,A rischio di abbandono
+C0097,7,43.95,19,Benessere e cura persona,1,Regolari
+C0098,15,106.57,3,Benessere e cura persona,0,Fedeli alto valore
+C0099,17,67.57,6,Benessere e cura persona,0,Fedeli alto valore
+C0100,2,18.15,80,Consegne a domicilio,3,Occasionali basso valore
+C0101,3,8.0,86,Consegne a domicilio,3,Occasionali basso valore
+C0102,5,45.44,149,Benessere e cura persona,2,A rischio di abbandono
+C0103,6,39.39,5,Assistenza tecnica,1,Regolari
+C0104,2,27.53,54,Consegne a domicilio,3,Occasionali basso valore
+C0105,11,48.88,133,Consegne a domicilio,2,A rischio di abbandono
+C0106,13,60.22,109,Consegne a domicilio,2,A rischio di abbandono
+C0107,10,39.11,20,Pulizie domestiche,1,Regolari
+C0108,8,44.23,19,Pulizie domestiche,1,Regolari
+C0109,17,91.37,1,Benessere e cura persona,0,Fedeli alto valore
+C0110,1,10.79,67,Assistenza tecnica,3,Occasionali basso valore
+C0111,8,36.45,19,Pulizie domestiche,1,Regolari
+C0112,7,37.32,11,Consegne a domicilio,1,Regolari
+C0113,9,33.94,7,Assistenza tecnica,1,Regolari
+C0114,1,21.5,20,Consegne a domicilio,3,Occasionali basso valore
+C0115,15,83.45,5,Benessere e cura persona,0,Fedeli alto valore
+C0116,3,12.44,119,Benessere e cura persona,3,Occasionali basso valore
+C0117,5,53.47,165,Assistenza tecnica,2,A rischio di abbandono
+C0118,2,29.55,100,Assistenza tecnica,3,Occasionali basso valore
+C0119,7,38.73,7,Pulizie domestiche,1,Regolari
+C0120,3,36.89,6,Assistenza tecnica,4,Nuovi clienti
+C0121,2,26.57,17,Assistenza tecnica,4,Nuovi clienti
+C0122,7,69.06,110,Benessere e cura persona,2,A rischio di abbandono
+C0123,22,81.62,11,Pulizie domestiche,0,Fedeli alto valore
+C0124,6,35.99,8,Consegne a domicilio,1,Regolari
+C0125,18,75.67,14,Benessere e cura persona,0,Fedeli alto valore
+C0126,3,51.35,15,Pulizie domestiche,4,Nuovi clienti
+C0127,4,39.46,6,Benessere e cura persona,4,Nuovi clienti
+C0128,14,82.51,15,Consegne a domicilio,0,Fedeli alto valore
+C0129,15,91.21,13,Pulizie domestiche,0,Fedeli alto valore
+C0130,2,50.38,9,Consegne a domicilio,4,Nuovi clienti
+C0131,21,89.64,6,Pulizie domestiche,0,Fedeli alto valore
+C0132,2,22.7,88,Consegne a domicilio,3,Occasionali basso valore
+C0133,2,55.64,19,Consegne a domicilio,4,Nuovi clienti
+C0134,9,39.15,23,Pulizie domestiche,1,Regolari
+C0135,1,49.59,17,Consegne a domicilio,4,Nuovi clienti
+C0136,17,92.16,12,Pulizie domestiche,0,Fedeli alto valore
+C0137,1,24.85,40,Consegne a domicilio,3,Occasionali basso valore
+C0138,2,49.9,16,Pulizie domestiche,4,Nuovi clienti
+C0139,7,37.97,99,Pulizie domestiche,2,A rischio di abbandono
+C0140,12,81.16,10,Pulizie domestiche,0,Fedeli alto valore
+C0141,3,45.42,9,Assistenza tecnica,4,Nuovi clienti
+C0142,2,52.4,4,Consegne a domicilio,4,Nuovi clienti
+C0143,1,23.52,64,Consegne a domicilio,3,Occasionali basso valore
+C0144,2,50.56,14,Consegne a domicilio,4,Nuovi clienti
+C0145,8,47.88,35,Pulizie domestiche,1,Regolari
+C0146,5,44.65,31,Assistenza tecnica,1,Regolari
+C0147,9,39.58,28,Consegne a domicilio,1,Regolari
+C0148,3,66.53,14,Assistenza tecnica,4,Nuovi clienti
+C0149,8,44.82,9,Consegne a domicilio,1,Regolari
+C0150,16,97.36,11,Assistenza tecnica,0,Fedeli alto valore
+C0151,6,45.03,116,Pulizie domestiche,2,A rischio di abbandono
+C0152,2,21.35,77,Consegne a domicilio,3,Occasionali basso valore
+C0153,18,90.68,14,Pulizie domestiche,0,Fedeli alto valore
+C0154,1,25.14,7,Pulizie domestiche,4,Nuovi clienti
+C0155,13,85.78,14,Pulizie domestiche,0,Fedeli alto valore
+C0156,8,54.08,97,Benessere e cura persona,2,A rischio di abbandono
+C0157,9,46.93,21,Benessere e cura persona,1,Regolari
+C0158,3,50.43,140,Assistenza tecnica,2,A rischio di abbandono
+C0159,9,64.25,122,Assistenza tecnica,2,A rischio di abbandono
+C0160,8,43.66,110,Benessere e cura persona,2,A rischio di abbandono
+C0161,19,76.63,3,Benessere e cura persona,0,Fedeli alto valore
+C0162,1,22.87,124,Consegne a domicilio,3,Occasionali basso valore
+C0163,8,35.9,30,Benessere e cura persona,1,Regolari
+C0164,18,70.67,4,Benessere e cura persona,0,Fedeli alto valore
+C0165,1,42.55,5,Consegne a domicilio,4,Nuovi clienti
+C0166,5,53.78,28,Assistenza tecnica,1,Regolari
+C0167,8,51.42,116,Consegne a domicilio,2,A rischio di abbandono
+C0168,10,44.52,129,Benessere e cura persona,2,A rischio di abbandono
+C0169,7,41.52,6,Assistenza tecnica,1,Regolari
+C0170,3,17.61,67,Assistenza tecnica,3,Occasionali basso valore
+C0171,6,40.17,18,Pulizie domestiche,1,Regolari
+C0172,2,60.83,20,Assistenza tecnica,4,Nuovi clienti
+C0173,7,53.48,24,Pulizie domestiche,1,Regolari
+C0174,2,18.31,41,Assistenza tecnica,3,Occasionali basso valore
+C0175,15,64.03,11,Pulizie domestiche,0,Fedeli alto valore
+C0176,15,76.06,13,Consegne a domicilio,0,Fedeli alto valore
+C0177,10,43.44,5,Benessere e cura persona,1,Regolari
+C0178,2,25.9,130,Assistenza tecnica,3,Occasionali basso valore
+C0179,3,24.21,63,Consegne a domicilio,3,Occasionali basso valore
+C0180,8,56.24,116,Consegne a domicilio,2,A rischio di abbandono
+C0181,3,11.22,121,Consegne a domicilio,3,Occasionali basso valore
+C0182,3,25.44,113,Assistenza tecnica,3,Occasionali basso valore
+C0183,1,42.11,6,Benessere e cura persona,4,Nuovi clienti
+C0184,10,39.11,9,Consegne a domicilio,1,Regolari
+C0185,5,55.4,92,Consegne a domicilio,2,A rischio di abbandono
+C0186,7,47.79,70,Assistenza tecnica,2,A rischio di abbandono
+C0187,12,41.21,5,Benessere e cura persona,1,Regolari
+C0188,13,81.05,3,Benessere e cura persona,0,Fedeli alto valore
+C0189,10,48.02,125,Consegne a domicilio,2,A rischio di abbandono
+C0190,8,41.29,27,Assistenza tecnica,1,Regolari
+C0191,4,8.0,74,Consegne a domicilio,3,Occasionali basso valore
+C0192,8,47.52,11,Pulizie domestiche,1,Regolari
+C0193,15,100.29,1,Pulizie domestiche,0,Fedeli alto valore
+C0194,3,19.36,114,Consegne a domicilio,3,Occasionali basso valore
+C0195,18,86.66,3,Benessere e cura persona,0,Fedeli alto valore
+C0196,9,63.73,14,Pulizie domestiche,1,Regolari
+C0197,2,41.94,6,Assistenza tecnica,4,Nuovi clienti
+C0198,1,30.29,105,Assistenza tecnica,3,Occasionali basso valore
+C0199,7,39.09,33,Consegne a domicilio,1,Regolari
+C0200,8,34.02,23,Assistenza tecnica,1,Regolari
+C0201,4,40.86,85,Consegne a domicilio,2,A rischio di abbandono
+C0202,2,11.4,71,Consegne a domicilio,3,Occasionali basso valore
+C0203,1,52.59,8,Pulizie domestiche,4,Nuovi clienti
+C0204,15,90.48,1,Pulizie domestiche,0,Fedeli alto valore
+C0205,16,107.98,13,Benessere e cura persona,0,Fedeli alto valore
+C0206,10,57.47,19,Consegne a domicilio,1,Regolari
+C0207,12,71.1,1,Pulizie domestiche,0,Fedeli alto valore
+C0208,4,44.17,91,Pulizie domestiche,2,A rischio di abbandono
+C0209,16,75.24,3,Pulizie domestiche,0,Fedeli alto valore
+C0210,1,72.38,7,Consegne a domicilio,4,Nuovi clienti
+C0211,9,44.13,150,Benessere e cura persona,2,A rischio di abbandono
+C0212,1,28.46,18,Pulizie domestiche,4,Nuovi clienti
+C0213,4,32.44,11,Assistenza tecnica,4,Nuovi clienti
+C0214,10,54.93,156,Benessere e cura persona,2,A rischio di abbandono
+C0215,5,56.29,76,Benessere e cura persona,2,A rischio di abbandono
+C0216,8,56.79,102,Pulizie domestiche,2,A rischio di abbandono
+C0217,13,67.24,8,Benessere e cura persona,0,Fedeli alto valore
+C0218,16,89.91,8,Assistenza tecnica,0,Fedeli alto valore
+C0219,2,20.85,55,Consegne a domicilio,3,Occasionali basso valore
+C0220,11,33.99,10,Consegne a domicilio,1,Regolari
+C0221,7,50.36,29,Benessere e cura persona,1,Regolari
+C0222,1,42.94,13,Consegne a domicilio,4,Nuovi clienti
+C0223,9,68.2,108,Assistenza tecnica,2,A rischio di abbandono
+C0224,1,14.86,79,Consegne a domicilio,3,Occasionali basso valore
+C0225,8,55.92,14,Assistenza tecnica,1,Regolari
+C0226,2,21.98,50,Consegne a domicilio,3,Occasionali basso valore
+C0227,16,83.27,8,Benessere e cura persona,0,Fedeli alto valore
+C0228,3,52.12,17,Pulizie domestiche,4,Nuovi clienti
+C0229,10,45.5,80,Assistenza tecnica,2,A rischio di abbandono
+C0230,16,76.0,14,Assistenza tecnica,0,Fedeli alto valore
+C0231,17,81.73,6,Benessere e cura persona,0,Fedeli alto valore
+C0232,4,48.37,28,Pulizie domestiche,1,Regolari
+C0233,2,11.37,119,Consegne a domicilio,3,Occasionali basso valore
+C0234,3,47.04,18,Pulizie domestiche,4,Nuovi clienti
+C0235,2,8.0,55,Benessere e cura persona,3,Occasionali basso valore
+C0236,4,42.06,124,Pulizie domestiche,2,A rischio di abbandono
+C0237,6,42.43,22,Pulizie domestiche,1,Regolari
+C0238,8,59.05,107,Assistenza tecnica,2,A rischio di abbandono
+C0239,9,70.05,14,Pulizie domestiche,0,Fedeli alto valore
+C0240,15,67.3,7,Benessere e cura persona,0,Fedeli alto valore
+C0241,6,54.85,141,Benessere e cura persona,2,A rischio di abbandono
+C0242,7,54.51,100,Assistenza tecnica,2,A rischio di abbandono
+C0243,10,35.92,24,Consegne a domicilio,1,Regolari
+C0244,1,47.75,14,Consegne a domicilio,4,Nuovi clienti
+C0245,2,25.93,9,Pulizie domestiche,4,Nuovi clienti
+C0246,1,12.63,48,Benessere e cura persona,3,Occasionali basso valore
+C0247,2,49.94,9,Pulizie domestiche,4,Nuovi clienti
+C0248,9,63.69,35,Assistenza tecnica,1,Regolari
+C0249,6,45.42,16,Consegne a domicilio,1,Regolari
+C0250,6,60.48,6,Pulizie domestiche,1,Regolari
+C0251,6,60.99,122,Pulizie domestiche,2,A rischio di abbandono
+C0252,3,11.54,121,Consegne a domicilio,3,Occasionali basso valore
+C0253,9,57.3,34,Consegne a domicilio,1,Regolari
+C0254,7,38.72,9,Consegne a domicilio,1,Regolari
+C0255,7,49.33,10,Consegne a domicilio,1,Regolari
+C0256,6,54.52,167,Benessere e cura persona,2,A rischio di abbandono
+C0257,10,64.95,82,Benessere e cura persona,2,A rischio di abbandono
+C0258,18,91.07,11,Benessere e cura persona,0,Fedeli alto valore
+C0259,16,90.47,5,Consegne a domicilio,0,Fedeli alto valore
+C0260,2,62.68,11,Assistenza tecnica,4,Nuovi clienti
+C0261,7,80.24,13,Pulizie domestiche,0,Fedeli alto valore
+C0262,7,64.99,109,Pulizie domestiche,2,A rischio di abbandono
+C0263,9,34.67,11,Assistenza tecnica,1,Regolari
+C0264,14,91.93,14,Pulizie domestiche,0,Fedeli alto valore
+C0265,4,21.01,71,Benessere e cura persona,3,Occasionali basso valore
+C0266,12,102.74,8,Pulizie domestiche,0,Fedeli alto valore
+C0267,8,38.07,9,Consegne a domicilio,1,Regolari
+C0268,17,94.78,3,Assistenza tecnica,0,Fedeli alto valore
+C0269,18,78.72,13,Benessere e cura persona,0,Fedeli alto valore
+C0270,20,105.52,10,Pulizie domestiche,0,Fedeli alto valore
+C0271,23,99.93,10,Pulizie domestiche,0,Fedeli alto valore
+C0272,15,81.86,15,Pulizie domestiche,0,Fedeli alto valore
+C0273,20,87.72,3,Consegne a domicilio,0,Fedeli alto valore
+C0274,3,52.86,14,Pulizie domestiche,4,Nuovi clienti
+C0275,6,38.85,153,Assistenza tecnica,2,A rischio di abbandono
+C0276,8,41.33,8,Consegne a domicilio,1,Regolari
+C0277,2,32.02,20,Consegne a domicilio,4,Nuovi clienti
+C0278,2,28.31,10,Pulizie domestiche,4,Nuovi clienti
+C0279,2,19.45,92,Consegne a domicilio,3,Occasionali basso valore
+C0280,2,15.03,129,Pulizie domestiche,3,Occasionali basso valore
+C0281,18,83.42,12,Consegne a domicilio,0,Fedeli alto valore
+C0282,8,60.4,29,Assistenza tecnica,1,Regolari
+C0283,12,44.86,29,Benessere e cura persona,1,Regolari
+C0284,6,45.68,25,Benessere e cura persona,1,Regolari
+C0285,2,29.56,10,Pulizie domestiche,4,Nuovi clienti
+C0286,4,42.88,19,Pulizie domestiche,1,Regolari
+C0287,16,51.09,4,Pulizie domestiche,0,Fedeli alto valore
+C0288,12,30.34,32,Pulizie domestiche,1,Regolari
+C0289,4,50.4,7,Benessere e cura persona,4,Nuovi clienti
+C0290,17,96.66,8,Pulizie domestiche,0,Fedeli alto valore
+C0291,3,11.13,112,Consegne a domicilio,3,Occasionali basso valore
+C0292,14,84.66,3,Assistenza tecnica,0,Fedeli alto valore
+C0293,1,16.23,75,Assistenza tecnica,3,Occasionali basso valore
+C0294,13,95.68,8,Consegne a domicilio,0,Fedeli alto valore
+C0295,1,14.88,67,Consegne a domicilio,3,Occasionali basso valore
+C0296,2,20.49,69,Consegne a domicilio,3,Occasionali basso valore
+C0297,2,27.99,52,Consegne a domicilio,3,Occasionali basso valore
+C0298,8,60.75,97,Consegne a domicilio,2,A rischio di abbandono
+C0299,4,52.52,75,Assistenza tecnica,2,A rischio di abbandono
+C0300,6,26.79,163,Benessere e cura persona,2,A rischio di abbandono
+C0301,2,47.19,154,Assistenza tecnica,2,A rischio di abbandono
+C0302,19,102.98,14,Pulizie domestiche,0,Fedeli alto valore
+C0303,1,52.41,10,Assistenza tecnica,4,Nuovi clienti
+C0304,3,31.02,9,Pulizie domestiche,4,Nuovi clienti
+C0305,1,21.75,41,Benessere e cura persona,3,Occasionali basso valore
+C0306,11,39.91,31,Consegne a domicilio,1,Regolari
+C0307,8,41.16,30,Benessere e cura persona,1,Regolari
+C0308,3,40.36,131,Consegne a domicilio,2,A rischio di abbandono
+C0309,9,29.46,28,Benessere e cura persona,1,Regolari
+C0310,15,64.36,1,Assistenza tecnica,0,Fedeli alto valore
+C0311,7,48.17,11,Consegne a domicilio,1,Regolari
+C0312,7,43.12,30,Assistenza tecnica,1,Regolari
+C0313,6,34.48,34,Benessere e cura persona,1,Regolari
+C0314,8,47.84,13,Consegne a domicilio,1,Regolari
+C0315,8,40.24,23,Consegne a domicilio,1,Regolari
+C0316,5,31.9,28,Pulizie domestiche,1,Regolari
+C0317,10,24.29,32,Pulizie domestiche,1,Regolari
+C0318,7,56.6,73,Pulizie domestiche,2,A rischio di abbandono
+C0319,8,29.03,9,Pulizie domestiche,1,Regolari
+C0320,1,15.72,70,Consegne a domicilio,3,Occasionali basso valore
+C0321,1,17.13,105,Benessere e cura persona,3,Occasionali basso valore
+C0322,2,48.85,14,Benessere e cura persona,4,Nuovi clienti
+C0323,11,33.46,7,Pulizie domestiche,1,Regolari
+C0324,3,27.94,16,Pulizie domestiche,4,Nuovi clienti
+C0325,3,20.54,53,Benessere e cura persona,3,Occasionali basso valore
+C0326,6,53.46,150,Consegne a domicilio,2,A rischio di abbandono
+C0327,7,50.94,72,Consegne a domicilio,2,A rischio di abbandono
+C0328,5,23.68,19,Consegne a domicilio,1,Regolari
+C0329,5,56.93,149,Assistenza tecnica,2,A rischio di abbandono
+C0330,10,43.54,24,Benessere e cura persona,1,Regolari
+C0331,2,69.09,122,Benessere e cura persona,2,A rischio di abbandono
+C0332,6,35.35,6,Assistenza tecnica,1,Regolari
+C0333,7,53.4,86,Assistenza tecnica,2,A rischio di abbandono
+C0334,3,18.04,125,Consegne a domicilio,3,Occasionali basso valore
+C0335,12,92.55,3,Pulizie domestiche,0,Fedeli alto valore
+C0336,3,27.09,15,Consegne a domicilio,4,Nuovi clienti
+C0337,16,102.54,13,Benessere e cura persona,0,Fedeli alto valore
+C0338,6,65.27,109,Assistenza tecnica,2,A rischio di abbandono
+C0339,15,81.45,12,Benessere e cura persona,0,Fedeli alto valore
+C0340,1,21.76,53,Benessere e cura persona,3,Occasionali basso valore
+C0341,23,68.5,6,Consegne a domicilio,0,Fedeli alto valore
+C0342,3,14.52,96,Consegne a domicilio,3,Occasionali basso valore
+C0343,7,53.38,122,Consegne a domicilio,2,A rischio di abbandono
+C0344,1,46.62,16,Consegne a domicilio,4,Nuovi clienti
+C0345,7,30.62,93,Assistenza tecnica,2,A rischio di abbandono
+C0346,6,46.63,131,Consegne a domicilio,2,A rischio di abbandono
+C0347,1,15.31,93,Pulizie domestiche,3,Occasionali basso valore
+C0348,9,37.69,20,Pulizie domestiche,1,Regolari
+C0349,2,55.48,18,Assistenza tecnica,4,Nuovi clienti
+C0350,16,64.27,1,Benessere e cura persona,0,Fedeli alto valore
+C0351,2,30.01,11,Assistenza tecnica,4,Nuovi clienti
+C0352,23,58.93,8,Pulizie domestiche,0,Fedeli alto valore
+C0353,1,39.08,3,Assistenza tecnica,4,Nuovi clienti
+C0354,2,67.83,13,Consegne a domicilio,4,Nuovi clienti
+C0355,9,50.2,5,Benessere e cura persona,1,Regolari
+C0356,1,52.69,18,Pulizie domestiche,4,Nuovi clienti
+C0357,5,51.52,138,Consegne a domicilio,2,A rischio di abbandono
+C0358,8,33.94,163,Pulizie domestiche,2,A rischio di abbandono
+C0359,1,37.05,2,Pulizie domestiche,4,Nuovi clienti
+C0360,2,33.71,20,Assistenza tecnica,4,Nuovi clienti
+C0361,2,18.19,74,Consegne a domicilio,3,Occasionali basso valore
+C0362,15,63.37,14,Consegne a domicilio,0,Fedeli alto valore
+C0363,19,64.47,2,Benessere e cura persona,0,Fedeli alto valore
+C0364,16,79.17,3,Pulizie domestiche,0,Fedeli alto valore
+C0365,8,34.26,166,Benessere e cura persona,2,A rischio di abbandono
+C0366,7,44.51,26,Consegne a domicilio,1,Regolari
+C0367,9,40.71,135,Consegne a domicilio,2,A rischio di abbandono
+C0368,6,63.19,161,Assistenza tecnica,2,A rischio di abbandono
+C0369,11,60.14,9,Pulizie domestiche,0,Fedeli alto valore
+C0370,1,14.11,94,Consegne a domicilio,3,Occasionali basso valore
+C0371,5,37.38,75,Pulizie domestiche,2,A rischio di abbandono
+C0372,10,34.66,17,Assistenza tecnica,1,Regolari
+C0373,7,42.58,34,Consegne a domicilio,1,Regolari
+C0374,10,44.38,19,Consegne a domicilio,1,Regolari
+C0375,17,68.18,15,Pulizie domestiche,0,Fedeli alto valore
+C0376,16,48.45,12,Benessere e cura persona,1,Regolari
+C0377,3,24.06,127,Consegne a domicilio,3,Occasionali basso valore
+C0378,9,50.12,34,Pulizie domestiche,1,Regolari
+C0379,8,44.19,16,Assistenza tecnica,1,Regolari
+C0380,6,46.07,147,Pulizie domestiche,2,A rischio di abbandono
+C0381,1,39.68,9,Consegne a domicilio,4,Nuovi clienti
+C0382,2,15.95,95,Assistenza tecnica,3,Occasionali basso valore
+C0383,3,55.72,165,Assistenza tecnica,2,A rischio di abbandono
+C0384,10,26.38,20,Pulizie domestiche,1,Regolari
+C0385,9,41.94,26,Consegne a domicilio,1,Regolari
+C0386,3,22.66,60,Consegne a domicilio,3,Occasionali basso valore
+C0387,6,24.71,110,Consegne a domicilio,2,A rischio di abbandono
+C0388,3,13.6,124,Consegne a domicilio,3,Occasionali basso valore
+C0389,19,108.38,7,Benessere e cura persona,0,Fedeli alto valore
+C0390,3,18.29,129,Consegne a domicilio,3,Occasionali basso valore
+C0391,8,56.94,87,Assistenza tecnica,2,A rischio di abbandono
+C0392,15,107.17,8,Pulizie domestiche,0,Fedeli alto valore
+C0393,1,45.13,9,Benessere e cura persona,4,Nuovi clienti
+C0394,4,25.55,89,Assistenza tecnica,3,Occasionali basso valore
+C0395,13,79.23,15,Pulizie domestiche,0,Fedeli alto valore
+C0396,8,39.61,14,Pulizie domestiche,1,Regolari
+C0397,8,41.7,151,Benessere e cura persona,2,A rischio di abbandono
+C0398,9,30.82,5,Consegne a domicilio,1,Regolari
+C0399,6,53.3,19,Benessere e cura persona,1,Regolari
+C0400,8,40.33,29,Benessere e cura persona,1,Regolari
+C0401,7,43.88,32,Assistenza tecnica,1,Regolari
+C0402,1,12.03,54,Benessere e cura persona,3,Occasionali basso valore
+C0403,3,58.76,163,Consegne a domicilio,2,A rischio di abbandono
+C0404,11,95.87,8,Pulizie domestiche,0,Fedeli alto valore
+C0405,2,18.51,66,Consegne a domicilio,3,Occasionali basso valore
+C0406,1,19.0,77,Assistenza tecnica,3,Occasionali basso valore
+C0407,9,50.2,31,Assistenza tecnica,1,Regolari
+C0408,1,16.67,80,Consegne a domicilio,3,Occasionali basso valore
+C0409,11,91.8,2,Benessere e cura persona,0,Fedeli alto valore
+C0410,1,23.36,51,Benessere e cura persona,3,Occasionali basso valore
+C0411,7,57.43,122,Pulizie domestiche,2,A rischio di abbandono
+C0412,7,44.36,166,Benessere e cura persona,2,A rischio di abbandono
+C0413,14,92.65,12,Benessere e cura persona,0,Fedeli alto valore
+C0414,3,8.0,42,Consegne a domicilio,3,Occasionali basso valore
+C0415,19,80.24,10,Pulizie domestiche,0,Fedeli alto valore
+C0416,10,26.63,27,Consegne a domicilio,1,Regolari
+C0417,16,67.11,14,Benessere e cura persona,0,Fedeli alto valore
+C0418,9,58.79,167,Consegne a domicilio,2,A rischio di abbandono
+C0419,7,35.09,21,Pulizie domestiche,1,Regolari
+C0420,4,17.83,105,Assistenza tecnica,3,Occasionali basso valore
+C0421,6,40.38,118,Consegne a domicilio,2,A rischio di abbandono
+C0422,12,52.29,14,Pulizie domestiche,1,Regolari
+C0423,11,73.72,13,Pulizie domestiche,0,Fedeli alto valore
+C0424,22,85.85,6,Pulizie domestiche,0,Fedeli alto valore
+C0425,1,37.15,15,Benessere e cura persona,4,Nuovi clienti
+C0426,9,35.57,122,Assistenza tecnica,2,A rischio di abbandono
+C0427,7,43.31,26,Pulizie domestiche,1,Regolari
+C0428,2,14.33,81,Pulizie domestiche,3,Occasionali basso valore
+C0429,17,83.67,4,Consegne a domicilio,0,Fedeli alto valore
+C0430,7,46.32,114,Pulizie domestiche,2,A rischio di abbandono
+C0431,4,11.3,66,Consegne a domicilio,3,Occasionali basso valore
+C0432,7,68.9,135,Assistenza tecnica,2,A rischio di abbandono
+C0433,7,43.27,70,Assistenza tecnica,2,A rischio di abbandono
+C0434,1,16.55,71,Consegne a domicilio,3,Occasionali basso valore
+C0435,14,72.91,12,Benessere e cura persona,0,Fedeli alto valore
+C0436,9,43.85,8,Assistenza tecnica,1,Regolari
+C0437,16,90.88,12,Assistenza tecnica,0,Fedeli alto valore
+C0438,1,71.57,16,Pulizie domestiche,4,Nuovi clienti
+C0439,6,55.21,124,Consegne a domicilio,2,A rischio di abbandono
+C0440,9,48.87,84,Assistenza tecnica,2,A rischio di abbandono
+C0441,3,21.13,35,Benessere e cura persona,3,Occasionali basso valore
+C0442,18,84.85,8,Benessere e cura persona,0,Fedeli alto valore
+C0443,7,49.66,74,Consegne a domicilio,2,A rischio di abbandono
+C0444,9,42.12,7,Benessere e cura persona,1,Regolari
+C0445,8,41.44,27,Consegne a domicilio,1,Regolari
+C0446,8,18.78,156,Consegne a domicilio,3,Occasionali basso valore
+C0447,2,24.54,56,Consegne a domicilio,3,Occasionali basso valore
+C0448,2,46.36,4,Pulizie domestiche,4,Nuovi clienti
+C0449,15,99.95,8,Pulizie domestiche,0,Fedeli alto valore
+C0450,3,52.92,14,Assistenza tecnica,4,Nuovi clienti
+C0451,14,64.31,2,Assistenza tecnica,0,Fedeli alto valore
+C0452,2,18.51,116,Consegne a domicilio,3,Occasionali basso valore
+C0453,9,35.3,125,Consegne a domicilio,2,A rischio di abbandono
+C0454,17,93.75,2,Benessere e cura persona,0,Fedeli alto valore
+C0455,11,75.96,7,Benessere e cura persona,0,Fedeli alto valore
+C0456,11,44.18,27,Consegne a domicilio,1,Regolari
+C0457,2,17.14,78,Pulizie domestiche,3,Occasionali basso valore
+C0458,9,40.43,24,Pulizie domestiche,1,Regolari
+C0459,4,26.27,103,Pulizie domestiche,3,Occasionali basso valore
+C0460,6,34.57,97,Consegne a domicilio,2,A rischio di abbandono
+C0461,2,19.13,7,Pulizie domestiche,4,Nuovi clienti
+C0462,17,67.69,5,Benessere e cura persona,0,Fedeli alto valore
+C0463,3,21.89,39,Consegne a domicilio,3,Occasionali basso valore
+C0464,7,45.74,20,Assistenza tecnica,1,Regolari
+C0465,3,46.58,4,Assistenza tecnica,4,Nuovi clienti
+C0466,9,60.45,113,Benessere e cura persona,2,A rischio di abbandono
+C0467,3,68.52,114,Pulizie domestiche,2,A rischio di abbandono
+C0468,1,21.86,108,Assistenza tecnica,3,Occasionali basso valore
+C0469,14,106.01,8,Pulizie domestiche,0,Fedeli alto valore
+C0470,2,49.69,18,Pulizie domestiche,4,Nuovi clienti
+C0471,10,43.59,35,Consegne a domicilio,1,Regolari
+C0472,8,42.86,17,Benessere e cura persona,1,Regolari
+C0473,18,93.33,12,Consegne a domicilio,0,Fedeli alto valore
+C0474,16,84.58,8,Pulizie domestiche,0,Fedeli alto valore
+C0475,12,37.81,22,Benessere e cura persona,1,Regolari
+C0476,8,60.7,17,Assistenza tecnica,1,Regolari
+C0477,9,35.61,10,Consegne a domicilio,1,Regolari
+C0478,3,48.83,3,Assistenza tecnica,4,Nuovi clienti
+C0479,7,46.01,164,Assistenza tecnica,2,A rischio di abbandono
+C0480,7,36.45,8,Consegne a domicilio,1,Regolari
+C0481,10,39.08,20,Consegne a domicilio,1,Regolari
+C0482,9,35.23,20,Benessere e cura persona,1,Regolari
+C0483,2,52.21,6,Assistenza tecnica,4,Nuovi clienti
+C0484,9,36.05,15,Pulizie domestiche,1,Regolari
+C0485,13,104.52,4,Benessere e cura persona,0,Fedeli alto valore
+C0486,10,64.5,19,Benessere e cura persona,1,Regolari
+C0487,7,37.07,15,Consegne a domicilio,1,Regolari
+C0488,7,32.27,16,Benessere e cura persona,1,Regolari
+C0489,2,50.77,13,Pulizie domestiche,4,Nuovi clienti
+C0490,2,70.45,2,Assistenza tecnica,4,Nuovi clienti
+C0491,3,37.97,159,Benessere e cura persona,2,A rischio di abbandono
+C0492,7,44.38,145,Consegne a domicilio,2,A rischio di abbandono
+C0493,8,58.71,154,Consegne a domicilio,2,A rischio di abbandono
+C0494,8,43.38,6,Pulizie domestiche,1,Regolari
+C0495,7,50.17,103,Consegne a domicilio,2,A rischio di abbandono
+C0496,1,42.88,8,Consegne a domicilio,4,Nuovi clienti
+C0497,9,50.65,14,Benessere e cura persona,1,Regolari
+C0498,2,52.33,11,Consegne a domicilio,4,Nuovi clienti
+C0499,10,49.84,29,Pulizie domestiche,1,Regolari
+C0500,1,45.17,10,Assistenza tecnica,4,Nuovi clienti

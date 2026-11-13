@@ -1,0 +1,501 @@
+id_cliente,profilo_nascosto
+C0001,A rischio di abbandono
+C0002,Regolari
+C0003,Occasionali basso valore
+C0004,A rischio di abbandono
+C0005,Fedeli alto valore
+C0006,Occasionali basso valore
+C0007,A rischio di abbandono
+C0008,A rischio di abbandono
+C0009,Fedeli alto valore
+C0010,Regolari
+C0011,Regolari
+C0012,Occasionali basso valore
+C0013,A rischio di abbandono
+C0014,A rischio di abbandono
+C0015,Regolari
+C0016,Regolari
+C0017,Nuovi clienti
+C0018,Fedeli alto valore
+C0019,A rischio di abbandono
+C0020,A rischio di abbandono
+C0021,A rischio di abbandono
+C0022,Regolari
+C0023,Occasionali basso valore
+C0024,Occasionali basso valore
+C0025,A rischio di abbandono
+C0026,Regolari
+C0027,Regolari
+C0028,Fedeli alto valore
+C0029,Fedeli alto valore
+C0030,A rischio di abbandono
+C0031,A rischio di abbandono
+C0032,Occasionali basso valore
+C0033,Regolari
+C0034,Regolari
+C0035,Regolari
+C0036,Regolari
+C0037,Fedeli alto valore
+C0038,Regolari
+C0039,Regolari
+C0040,A rischio di abbandono
+C0041,Regolari
+C0042,Occasionali basso valore
+C0043,A rischio di abbandono
+C0044,Regolari
+C0045,Occasionali basso valore
+C0046,A rischio di abbandono
+C0047,Regolari
+C0048,Regolari
+C0049,A rischio di abbandono
+C0050,Fedeli alto valore
+C0051,Regolari
+C0052,Fedeli alto valore
+C0053,A rischio di abbandono
+C0054,A rischio di abbandono
+C0055,A rischio di abbandono
+C0056,A rischio di abbandono
+C0057,Regolari
+C0058,Nuovi clienti
+C0059,Fedeli alto valore
+C0060,Fedeli alto valore
+C0061,A rischio di abbandono
+C0062,Regolari
+C0063,Nuovi clienti
+C0064,A rischio di abbandono
+C0065,A rischio di abbandono
+C0066,Nuovi clienti
+C0067,Nuovi clienti
+C0068,Regolari
+C0069,Fedeli alto valore
+C0070,Regolari
+C0071,Regolari
+C0072,Regolari
+C0073,Occasionali basso valore
+C0074,Regolari
+C0075,Fedeli alto valore
+C0076,Regolari
+C0077,Regolari
+C0078,A rischio di abbandono
+C0079,Nuovi clienti
+C0080,A rischio di abbandono
+C0081,A rischio di abbandono
+C0082,Regolari
+C0083,A rischio di abbandono
+C0084,Fedeli alto valore
+C0085,Fedeli alto valore
+C0086,Fedeli alto valore
+C0087,A rischio di abbandono
+C0088,Regolari
+C0089,Fedeli alto valore
+C0090,Nuovi clienti
+C0091,Fedeli alto valore
+C0092,A rischio di abbandono
+C0093,Regolari
+C0094,Regolari
+C0095,Regolari
+C0096,A rischio di abbandono
+C0097,Regolari
+C0098,Fedeli alto valore
+C0099,Fedeli alto valore
+C0100,Occasionali basso valore
+C0101,Occasionali basso valore
+C0102,A rischio di abbandono
+C0103,Regolari
+C0104,Occasionali basso valore
+C0105,A rischio di abbandono
+C0106,A rischio di abbandono
+C0107,Regolari
+C0108,Regolari
+C0109,Fedeli alto valore
+C0110,Occasionali basso valore
+C0111,Regolari
+C0112,Regolari
+C0113,Regolari
+C0114,Nuovi clienti
+C0115,Fedeli alto valore
+C0116,Occasionali basso valore
+C0117,A rischio di abbandono
+C0118,A rischio di abbandono
+C0119,Regolari
+C0120,Nuovi clienti
+C0121,Nuovi clienti
+C0122,A rischio di abbandono
+C0123,Fedeli alto valore
+C0124,Regolari
+C0125,Fedeli alto valore
+C0126,Nuovi clienti
+C0127,Regolari
+C0128,Fedeli alto valore
+C0129,Fedeli alto valore
+C0130,Nuovi clienti
+C0131,Fedeli alto valore
+C0132,Occasionali basso valore
+C0133,Nuovi clienti
+C0134,Regolari
+C0135,Nuovi clienti
+C0136,Fedeli alto valore
+C0137,Occasionali basso valore
+C0138,Nuovi clienti
+C0139,A rischio di abbandono
+C0140,Fedeli alto valore
+C0141,Nuovi clienti
+C0142,Nuovi clienti
+C0143,Occasionali basso valore
+C0144,Nuovi clienti
+C0145,Regolari
+C0146,Regolari
+C0147,Regolari
+C0148,Nuovi clienti
+C0149,Regolari
+C0150,Fedeli alto valore
+C0151,A rischio di abbandono
+C0152,Occasionali basso valore
+C0153,Fedeli alto valore
+C0154,Nuovi clienti
+C0155,Fedeli alto valore
+C0156,A rischio di abbandono
+C0157,Regolari
+C0158,A rischio di abbandono
+C0159,A rischio di abbandono
+C0160,A rischio di abbandono
+C0161,Fedeli alto valore
+C0162,Occasionali basso valore
+C0163,Regolari
+C0164,Fedeli alto valore
+C0165,Nuovi clienti
+C0166,Regolari
+C0167,A rischio di abbandono
+C0168,A rischio di abbandono
+C0169,Regolari
+C0170,Occasionali basso valore
+C0171,Regolari
+C0172,Nuovi clienti
+C0173,Regolari
+C0174,Occasionali basso valore
+C0175,Fedeli alto valore
+C0176,Fedeli alto valore
+C0177,Regolari
+C0178,Occasionali basso valore
+C0179,Occasionali basso valore
+C0180,A rischio di abbandono
+C0181,Occasionali basso valore
+C0182,Occasionali basso valore
+C0183,Nuovi clienti
+C0184,Regolari
+C0185,A rischio di abbandono
+C0186,A rischio di abbandono
+C0187,Regolari
+C0188,Fedeli alto valore
+C0189,A rischio di abbandono
+C0190,Regolari
+C0191,Occasionali basso valore
+C0192,Regolari
+C0193,Fedeli alto valore
+C0194,Occasionali basso valore
+C0195,Fedeli alto valore
+C0196,Fedeli alto valore
+C0197,Nuovi clienti
+C0198,Occasionali basso valore
+C0199,Regolari
+C0200,Regolari
+C0201,A rischio di abbandono
+C0202,Occasionali basso valore
+C0203,Nuovi clienti
+C0204,Fedeli alto valore
+C0205,Fedeli alto valore
+C0206,Regolari
+C0207,Fedeli alto valore
+C0208,A rischio di abbandono
+C0209,Fedeli alto valore
+C0210,Nuovi clienti
+C0211,A rischio di abbandono
+C0212,Nuovi clienti
+C0213,Regolari
+C0214,A rischio di abbandono
+C0215,A rischio di abbandono
+C0216,A rischio di abbandono
+C0217,Fedeli alto valore
+C0218,Fedeli alto valore
+C0219,Occasionali basso valore
+C0220,Regolari
+C0221,Regolari
+C0222,Nuovi clienti
+C0223,A rischio di abbandono
+C0224,Occasionali basso valore
+C0225,Regolari
+C0226,Occasionali basso valore
+C0227,Fedeli alto valore
+C0228,Nuovi clienti
+C0229,A rischio di abbandono
+C0230,Fedeli alto valore
+C0231,Fedeli alto valore
+C0232,Regolari
+C0233,Occasionali basso valore
+C0234,Nuovi clienti
+C0235,Occasionali basso valore
+C0236,A rischio di abbandono
+C0237,Regolari
+C0238,A rischio di abbandono
+C0239,Fedeli alto valore
+C0240,Fedeli alto valore
+C0241,A rischio di abbandono
+C0242,A rischio di abbandono
+C0243,Regolari
+C0244,Nuovi clienti
+C0245,Nuovi clienti
+C0246,Occasionali basso valore
+C0247,Nuovi clienti
+C0248,Regolari
+C0249,Regolari
+C0250,Regolari
+C0251,A rischio di abbandono
+C0252,Occasionali basso valore
+C0253,Regolari
+C0254,Regolari
+C0255,Regolari
+C0256,A rischio di abbandono
+C0257,A rischio di abbandono
+C0258,Fedeli alto valore
+C0259,Fedeli alto valore
+C0260,Nuovi clienti
+C0261,Fedeli alto valore
+C0262,A rischio di abbandono
+C0263,Regolari
+C0264,Fedeli alto valore
+C0265,Occasionali basso valore
+C0266,Fedeli alto valore
+C0267,Regolari
+C0268,Fedeli alto valore
+C0269,Fedeli alto valore
+C0270,Fedeli alto valore
+C0271,Fedeli alto valore
+C0272,Fedeli alto valore
+C0273,Fedeli alto valore
+C0274,Nuovi clienti
+C0275,A rischio di abbandono
+C0276,Regolari
+C0277,Regolari
+C0278,Nuovi clienti
+C0279,Occasionali basso valore
+C0280,Occasionali basso valore
+C0281,Fedeli alto valore
+C0282,Regolari
+C0283,Regolari
+C0284,Regolari
+C0285,Nuovi clienti
+C0286,Regolari
+C0287,Fedeli alto valore
+C0288,Regolari
+C0289,Nuovi clienti
+C0290,Fedeli alto valore
+C0291,Occasionali basso valore
+C0292,Fedeli alto valore
+C0293,Occasionali basso valore
+C0294,Fedeli alto valore
+C0295,Occasionali basso valore
+C0296,Occasionali basso valore
+C0297,Occasionali basso valore
+C0298,A rischio di abbandono
+C0299,A rischio di abbandono
+C0300,A rischio di abbandono
+C0301,A rischio di abbandono
+C0302,Fedeli alto valore
+C0303,Nuovi clienti
+C0304,Nuovi clienti
+C0305,Occasionali basso valore
+C0306,Regolari
+C0307,Regolari
+C0308,A rischio di abbandono
+C0309,Regolari
+C0310,Fedeli alto valore
+C0311,Regolari
+C0312,Regolari
+C0313,Regolari
+C0314,Regolari
+C0315,Regolari
+C0316,Regolari
+C0317,Regolari
+C0318,A rischio di abbandono
+C0319,Regolari
+C0320,Occasionali basso valore
+C0321,Occasionali basso valore
+C0322,Nuovi clienti
+C0323,Regolari
+C0324,Nuovi clienti
+C0325,Occasionali basso valore
+C0326,A rischio di abbandono
+C0327,A rischio di abbandono
+C0328,Nuovi clienti
+C0329,A rischio di abbandono
+C0330,Regolari
+C0331,A rischio di abbandono
+C0332,Regolari
+C0333,A rischio di abbandono
+C0334,Occasionali basso valore
+C0335,Fedeli alto valore
+C0336,Nuovi clienti
+C0337,Fedeli alto valore
+C0338,A rischio di abbandono
+C0339,Fedeli alto valore
+C0340,Occasionali basso valore
+C0341,Fedeli alto valore
+C0342,Occasionali basso valore
+C0343,A rischio di abbandono
+C0344,Nuovi clienti
+C0345,A rischio di abbandono
+C0346,A rischio di abbandono
+C0347,Occasionali basso valore
+C0348,Regolari
+C0349,Nuovi clienti
+C0350,Fedeli alto valore
+C0351,Nuovi clienti
+C0352,Fedeli alto valore
+C0353,Nuovi clienti
+C0354,Nuovi clienti
+C0355,Regolari
+C0356,Nuovi clienti
+C0357,A rischio di abbandono
+C0358,A rischio di abbandono
+C0359,Nuovi clienti
+C0360,Nuovi clienti
+C0361,Occasionali basso valore
+C0362,Fedeli alto valore
+C0363,Fedeli alto valore
+C0364,Fedeli alto valore
+C0365,A rischio di abbandono
+C0366,Regolari
+C0367,A rischio di abbandono
+C0368,A rischio di abbandono
+C0369,Regolari
+C0370,Occasionali basso valore
+C0371,A rischio di abbandono
+C0372,Regolari
+C0373,Regolari
+C0374,Regolari
+C0375,Fedeli alto valore
+C0376,Fedeli alto valore
+C0377,Occasionali basso valore
+C0378,Regolari
+C0379,Regolari
+C0380,A rischio di abbandono
+C0381,Nuovi clienti
+C0382,Occasionali basso valore
+C0383,A rischio di abbandono
+C0384,Regolari
+C0385,Regolari
+C0386,Occasionali basso valore
+C0387,A rischio di abbandono
+C0388,Occasionali basso valore
+C0389,Fedeli alto valore
+C0390,Occasionali basso valore
+C0391,A rischio di abbandono
+C0392,Fedeli alto valore
+C0393,Nuovi clienti
+C0394,A rischio di abbandono
+C0395,Fedeli alto valore
+C0396,Regolari
+C0397,A rischio di abbandono
+C0398,Regolari
+C0399,Regolari
+C0400,Regolari
+C0401,Regolari
+C0402,Occasionali basso valore
+C0403,A rischio di abbandono
+C0404,Fedeli alto valore
+C0405,Occasionali basso valore
+C0406,Occasionali basso valore
+C0407,Regolari
+C0408,Occasionali basso valore
+C0409,Fedeli alto valore
+C0410,Occasionali basso valore
+C0411,A rischio di abbandono
+C0412,A rischio di abbandono
+C0413,Fedeli alto valore
+C0414,Occasionali basso valore
+C0415,Fedeli alto valore
+C0416,Regolari
+C0417,Fedeli alto valore
+C0418,A rischio di abbandono
+C0419,Regolari
+C0420,Occasionali basso valore
+C0421,A rischio di abbandono
+C0422,Fedeli alto valore
+C0423,Fedeli alto valore
+C0424,Fedeli alto valore
+C0425,Nuovi clienti
+C0426,A rischio di abbandono
+C0427,Regolari
+C0428,Occasionali basso valore
+C0429,Fedeli alto valore
+C0430,A rischio di abbandono
+C0431,Occasionali basso valore
+C0432,A rischio di abbandono
+C0433,A rischio di abbandono
+C0434,Occasionali basso valore
+C0435,Fedeli alto valore
+C0436,Regolari
+C0437,Fedeli alto valore
+C0438,Nuovi clienti
+C0439,A rischio di abbandono
+C0440,A rischio di abbandono
+C0441,Occasionali basso valore
+C0442,Fedeli alto valore
+C0443,A rischio di abbandono
+C0444,Regolari
+C0445,Regolari
+C0446,A rischio di abbandono
+C0447,Occasionali basso valore
+C0448,Nuovi clienti
+C0449,Fedeli alto valore
+C0450,Nuovi clienti
+C0451,Fedeli alto valore
+C0452,Occasionali basso valore
+C0453,A rischio di abbandono
+C0454,Fedeli alto valore
+C0455,Fedeli alto valore
+C0456,Regolari
+C0457,Occasionali basso valore
+C0458,Regolari
+C0459,A rischio di abbandono
+C0460,A rischio di abbandono
+C0461,Nuovi clienti
+C0462,Fedeli alto valore
+C0463,Occasionali basso valore
+C0464,Regolari
+C0465,Nuovi clienti
+C0466,A rischio di abbandono
+C0467,A rischio di abbandono
+C0468,Occasionali basso valore
+C0469,Fedeli alto valore
+C0470,Nuovi clienti
+C0471,Regolari
+C0472,Regolari
+C0473,Fedeli alto valore
+C0474,Fedeli alto valore
+C0475,Regolari
+C0476,Regolari
+C0477,Regolari
+C0478,Nuovi clienti
+C0479,A rischio di abbandono
+C0480,Regolari
+C0481,Regolari
+C0482,Regolari
+C0483,Nuovi clienti
+C0484,Regolari
+C0485,Fedeli alto valore
+C0486,Regolari
+C0487,Regolari
+C0488,Regolari
+C0489,Nuovi clienti
+C0490,Nuovi clienti
+C0491,A rischio di abbandono
+C0492,A rischio di abbandono
+C0493,A rischio di abbandono
+C0494,Regolari
+C0495,A rischio di abbandono
+C0496,Nuovi clienti
+C0497,Regolari
+C0498,Nuovi clienti
+C0499,Regolari
+C0500,Nuovi clienti
