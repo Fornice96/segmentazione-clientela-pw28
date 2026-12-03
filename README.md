@@ -28,7 +28,10 @@ Università Telematica Pegaso, A.A. 2026/2027.
 
 ## Avvio rapido (circa 5 minuti)
 
-Serve Python 3.10 o successivo. Da terminale, nella cartella del progetto:
+Dashboard online: <https://segmentazione-clientela-pw28.streamlit.app/>
+
+Per eseguirla sul proprio computer serve Python 3.10 o successivo. Da terminale,
+nella cartella del progetto:
 
 ```bash
 python3 -m venv .venv            # ambiente isolato (una volta sola)
@@ -39,28 +42,20 @@ streamlit run app.py             # apre la dashboard nel browser
 ```
 
 Per le volte successive bastano `source .venv/bin/activate` e `streamlit run app.py`.
-Su macOS si può anche fare doppio clic su `Avvia dashboard.command`, che esegue da solo
-tutti i passaggi.
 
-Per usare la pipeline senza dashboard:
+## Rigenerare dati e risultati
+
+Senza dashboard, dalla stessa cartella e con l'ambiente attivo:
 
 ```bash
-python3 genera_dati.py           # crea dati_clienti.csv
-python3 clustering.py            # stampa i risultati e crea risultati_segmentazione.csv
+python3 genera_dati.py               # crea dati_clienti.csv e dati_clienti_profili_nascosti.csv
+python3 clustering.py                # stampa i risultati e crea risultati_segmentazione.csv
+python3 clustering.py --k 4          # come sopra, con K fissato a 4
 python3 clustering.py --robustezza   # analisi critica (circa 15 secondi)
 ```
 
-## File del progetto
-
-| File | Contenuto |
-|---|---|
-| `genera_dati.py` | Generatore di dati sintetici riproducibili (seed 42) |
-| `clustering.py` | Pipeline di segmentazione: preparazione, scelta di K, K-means, profili, validazione |
-| `app.py` | Dashboard interattiva Streamlit |
-| `dati_clienti.csv` | Dataset generato (500 clienti) |
-| `dati_clienti_profili_nascosti.csv` | Profili usati nella generazione, solo per la validazione |
-| `risultati_segmentazione.csv` | Segmento assegnato a ogni cliente |
-| `requirements.txt` | Librerie Python necessarie |
+Con le impostazioni predefinite (500 clienti, seed 42) i tre file CSV risultano
+identici a quelli presenti nella repository.
 
 ## Riproducibilità
 
@@ -101,8 +96,11 @@ Senza trasformazione logaritmica, sui dati predefiniti il silhouette sceglie K =
 (ARI 0,23) pur avendo un valore più alto (0,44): un silhouette elevato non garantisce
 da solo una segmentazione utile.
 
-## Strumenti
+## Strumenti e uso dell'intelligenza artificiale
 
 Python, pandas, NumPy, scikit-learn, Streamlit, Plotly.
+
 Il progetto è stato sviluppato con il supporto di un assistente di intelligenza
-artificiale (Claude, Anthropic), come dichiarato nell'elaborato.
+artificiale (Claude, Anthropic), che ha contribuito alla scrittura e alla revisione del
+codice. Impostazione, scelte metodologiche e interpretazione dei risultati sono
+descritte e motivate nell'elaborato, come dichiarato nella dichiarazione di autenticità.

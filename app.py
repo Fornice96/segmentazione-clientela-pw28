@@ -1,12 +1,14 @@
-"""
-app.py
-------
-Dashboard interattiva (Streamlit) per la segmentazione automatica della
-clientela - PW 28.
+"""Dashboard interattiva (Streamlit) per la segmentazione della clientela.
+
+Progetto PW 28. La logica di calcolo sta in clustering.py e genera_dati.py: qui
+ci sono solo l'interfaccia e i grafici.
 
 Avvio:
     streamlit run app.py
 Si apre da sola nel browser (di solito su http://localhost:8501).
+
+Streamlit riesegue questo file dall'alto a ogni interazione dell'utente; per
+questo i calcoli pesanti sono messi in funzioni con @st.cache_data.
 """
 
 import pandas as pd
@@ -14,11 +16,26 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from clustering import (PESO_CATEGORIA_PREDEFINITO, VARIABILE_CATEGORICA,
-                        VARIABILI_NUMERICHE, assegna_nuovi_clienti,
-                        confronta_con_profili_nascosti, confronto_preprocessing,
-                        prepara_variabili, pulisci_dati, profili_segmenti, azione_marketing,
-                        segmenta, test_robustezza, valuta_k_stabilita)
+from clustering import (
+    K_ATTESO,
+    K_MAX,
+    K_MIN,
+    N_PROVE_STABILITA,
+    PESO_CATEGORIA_PREDEFINITO,
+    VARIABILE_CATEGORICA,
+    VARIABILI_NUMERICHE,
+    analisi_robustezza,
+    assegna_nuovi_clienti,
+    azione_marketing,
+    confronta_con_profili_nascosti,
+    confronto_preprocessing,
+    k_migliore,
+    prepara_variabili,
+    profili_segmenti,
+    pulisci_dati,
+    segmenta,
+    valuta_k_stabilita,
+)
 from genera_dati import N_CLIENTI_PREDEFINITO, SEED_PREDEFINITO, genera_clienti
 
 st.set_page_config(page_title="Segmentazione clientela", page_icon="📊",
@@ -34,6 +51,13 @@ ETICHETTE = {
     "data_iscrizione": "Data di iscrizione",
 }
 
+# Nomi dei campi opzionali del CSV caricato, usati solo per i filtri
+CAMPI_FILTRO = ("zona", "data_iscrizione")
+
+COLORE_EVIDENZA = "#1565C0"   # K scelto nel grafico del silhouette
+COLORE_SPENTO = "#90A4AE"     # gli altri K
+COLORE_STABILITA = "#2E7D32"
+
 COLORI = {
     "Fedeli alto valore": "#2E7D32",
     "Regolari": "#1565C0",
@@ -45,34 +69,40 @@ PALETTE_EXTRA = px.colors.qualitative.Set2
 
 
 def colore(segmento: str, i: int) -> str:
+    """Colore di un segmento; per i nomi non previsti usa una palette di riserva."""
     return COLORI.get(segmento.split(" (")[0], PALETTE_EXTRA[i % len(PALETTE_EXTRA)])
 
 
 @st.cache_data
 def carica_dati_sintetici(n: int, seed: int) -> pd.DataFrame:
+    """Genera i dati sintetici (in cache: si rigenerano solo se cambiano n o seed)."""
     return genera_clienti(n, seed)
 
 
 @st.cache_data
 def esegui_segmentazione(df: pd.DataFrame, k, peso: float, usa_log: bool,
                          criterio: str = "silhouette"):
+    """Esegue la segmentazione completa (in cache)."""
     return segmenta(df, k, peso, usa_log=usa_log, criterio=criterio)
 
 
 @st.cache_data(show_spinner="Calcolo della stabilità in corso...")
 def esegui_stabilita(df: pd.DataFrame, peso: float, usa_log: bool):
+    """Calcola la stabilità per ogni K (lento, quindi in cache)."""
     X, _ = prepara_variabili(df, peso, usa_log)
     return valuta_k_stabilita(X)
 
 
 @st.cache_data
 def esegui_confronto(df: pd.DataFrame, nascosti, peso: float):
+    """Confronto con e senza logaritmo (in cache)."""
     return confronto_preprocessing(df, nascosti, peso)
 
 
 @st.cache_data(show_spinner="Test di robustezza in corso...")
 def esegui_robustezza(con_stabilita: bool = False):
-    return test_robustezza(con_stabilita=con_stabilita)
+    """Test di robustezza su dati sempre meno netti (in cache)."""
+    return analisi_robustezza(con_stabilita=con_stabilita)
 
 
 # ---------------------------------------------------------------------------
@@ -108,7 +138,7 @@ else:
     if mancanti:
         st.error("Nel file mancano le colonne: " + ", ".join(mancanti))
         st.stop()
-    opzionali = [c for c in ("zona", "data_iscrizione") if c in dati.columns]
+    opzionali = [c for c in CAMPI_FILTRO if c in dati.columns]
     righe_prima = len(dati)
     dati = pulisci_dati(dati[richieste + opzionali])
     if len(dati) != righe_prima:
@@ -127,7 +157,7 @@ scelta_k = st.sidebar.radio(
 k = None
 criterio = "stabilita" if "stabilità" in scelta_k else "silhouette"
 if scelta_k == "Manuale":
-    k = st.sidebar.slider("K", 2, 8, 5)
+    k = st.sidebar.slider("K", K_MIN, K_MAX, K_ATTESO)
 peso = st.sidebar.slider("Peso della categoria preferita", 0.0, 1.0,
                          PESO_CATEGORIA_PREDEFINITO, step=0.1,
                          help="0 = la categoria non influisce sui gruppi; "
@@ -174,9 +204,9 @@ if vista.empty:
     st.stop()
 
 # Profili ricalcolati sui soli clienti filtrati (stessi nomi di segmento)
-_nomi = clienti.groupby("cluster")["segmento"].first()
+nome_di_cluster = clienti.groupby("cluster")["segmento"].first()
 profili_vista = profili_segmenti(vista, vista["cluster"].to_numpy())
-profili_vista.insert(0, "segmento", profili_vista.index.map(_nomi))
+profili_vista.insert(0, "segmento", profili_vista.index.map(nome_di_cluster))
 profili_vista["azione_marketing"] = profili_vista["segmento"].map(azione_marketing)
 profili_vista = profili_vista.sort_values("valore_6_mesi", ascending=False)
 
@@ -202,7 +232,7 @@ tab_seg, tab_prof, tab_k, tab_esplora, tab_nuovo, tab_dati, tab_rob = st.tabs(
      "🧪 Analisi critica"])
 
 # ---------------------------------------------------------------------------
-# Tab 1: mappa dei segmenti
+# Scheda 1: mappa dei segmenti
 # ---------------------------------------------------------------------------
 with tab_seg:
     sx, dx = st.columns([3, 2])
@@ -247,23 +277,26 @@ with tab_seg:
     st.plotly_chart(fig, width="stretch")
 
 # ---------------------------------------------------------------------------
-# Tab 2: profili e azioni di marketing
+# Scheda 2: profili e azioni di marketing
 # ---------------------------------------------------------------------------
 with tab_prof:
     st.subheader("Profilo medio di ogni segmento")
     tabella = profili_vista[["segmento", "clienti", "quota_%", "frequenza",
-                       "spesa_media", "giorni_ultima", "valore_6_mesi",
-                       "categoria_principale"]]
+                             "spesa_media", "giorni_ultima", "valore_6_mesi",
+                             "categoria_principale"]]
     st.dataframe(
         tabella, hide_index=True, width="stretch",
         column_config={
             "segmento": "Segmento", "clienti": "Clienti",
             "quota_%": st.column_config.NumberColumn("Quota", format="%.1f %%"),
-            "frequenza": st.column_config.NumberColumn("Frequenza media", format="%.1f"),
-            "spesa_media": st.column_config.NumberColumn("Spesa media", format="€ %.2f"),
-            "giorni_ultima": st.column_config.NumberColumn("Giorni dall'ultima", format="%.0f"),
-            "valore_6_mesi": st.column_config.NumberColumn("Valore 6 mesi", format="€ %.0f",
-                                                           help="Frequenza × spesa media"),
+            "frequenza": st.column_config.NumberColumn(
+                "Frequenza media", format="%.1f"),
+            "spesa_media": st.column_config.NumberColumn(
+                "Spesa media", format="€ %.2f"),
+            "giorni_ultima": st.column_config.NumberColumn(
+                "Giorni dall'ultima", format="%.0f"),
+            "valore_6_mesi": st.column_config.NumberColumn(
+                "Valore 6 mesi", format="€ %.0f", help="Frequenza × spesa media"),
             "categoria_principale": "Categoria principale",
         })
 
@@ -288,11 +321,11 @@ with tab_prof:
                      "Segmento da interpretare manualmente.")
 
 # ---------------------------------------------------------------------------
-# Tab 3: scelta di K
+# Scheda 3: scelta di K
 # ---------------------------------------------------------------------------
 with tab_k:
     st.markdown("Per scegliere quanti gruppi creare si prova K-means con "
-                "K da 2 a 8 e si confrontano due indicatori.")
+                f"K da {K_MIN} a {K_MAX} e si confrontano due indicatori.")
     val = ris["valutazione_k"]
     sx, dx = st.columns(2)
     with sx:
@@ -306,8 +339,8 @@ with tab_k:
                    "è nel \"gomito\", dove smette di scendere velocemente.")
     with dx:
         fig = go.Figure(go.Bar(x=val["k"], y=val["silhouette"],
-                               marker_color=["#1565C0" if kk == ris["k"]
-                                             else "#90A4AE" for kk in val["k"]]))
+                               marker_color=[COLORE_EVIDENZA if kk == ris["k"]
+                                             else COLORE_SPENTO for kk in val["k"]]))
         fig.update_layout(title="Silhouette score", height=380,
                           xaxis_title="K", yaxis_title="Silhouette")
         st.plotly_chart(fig, width="stretch")
@@ -319,44 +352,43 @@ with tab_k:
         "modo di scegliere K è chiedersi se quei gruppi **ricompaiono** "
         "analizzando clienti diversi: i clienti vengono divisi a caso in due "
         "metà, K-means viene addestrato separatamente su ciascuna e si misura "
-        "quanto le due analisi concordano (Adjusted Rand Index, media su 20 "
-        "divisioni). Un valore vicino a 1 indica che quei gruppi sono una "
-        "caratteristica dei dati e non del campione.")
+        "quanto le due analisi concordano (Adjusted Rand Index, media su "
+        f"{N_PROVE_STABILITA} divisioni). Un valore vicino a 1 indica che "
+        "quei gruppi sono una caratteristica dei dati e non del campione.")
     stab = esegui_stabilita(dati, peso, usa_log)
-    k_stab = int(stab.loc[stab["stabilita"].idxmax(), "k"])
+    k_stab = k_migliore(stab, "stabilita")
     fig = go.Figure(go.Scatter(x=stab["k"], y=stab["stabilita"],
-                               mode="lines+markers", line=dict(color="#2E7D32")))
+                               mode="lines+markers", line=dict(color=COLORE_STABILITA)))
     fig.add_vline(x=k_stab, line_dash="dash", line_color="grey")
     fig.update_layout(title="Stabilità della soluzione al variare di K",
                       height=380, xaxis_title="K", yaxis_title="Stabilità",
                       yaxis_range=[0, 1])
     st.plotly_chart(fig, width="stretch")
     sx, dx = st.columns(2)
-    sx.metric("K scelto dal silhouette", ris["valutazione_k"].loc[
-        ris["valutazione_k"]["silhouette"].idxmax(), "k"])
+    sx.metric("K scelto dal silhouette", k_migliore(val, "silhouette"))
     dx.metric("K scelto dalla stabilità", k_stab)
     st.dataframe(val.merge(stab, on="k").round(3), hide_index=True,
                  width="stretch")
 
 # ---------------------------------------------------------------------------
-# Tab 4: esplora i clienti
+# Scheda 4: esplora i clienti
 # ---------------------------------------------------------------------------
 with tab_esplora:
     seg_sel = st.multiselect("Segmenti", ordine, default=ordine)
     filtrati = vista[vista["segmento"].isin(seg_sel)]
-    extra = [c for c in ("zona", "data_iscrizione") if c in filtrati.columns]
+    extra = [c for c in CAMPI_FILTRO if c in filtrati.columns]
     colonne = ["id_cliente", "segmento", *extra, *VARIABILI_NUMERICHE,
                VARIABILE_CATEGORICA]
     st.write(f"{len(filtrati)} clienti selezionati (filtri di zona, periodo e "
              "categoria nella barra laterale)")
     st.dataframe(filtrati[colonne], hide_index=True, width="stretch",
-                 column_config={k_: v for k_, v in ETICHETTE.items()})
+                 column_config=ETICHETTE)
     st.download_button("⬇️ Scarica la selezione (CSV)",
                        filtrati[colonne].to_csv(index=False).encode("utf-8"),
                        "clienti_segmentati.csv", "text/csv")
 
 # ---------------------------------------------------------------------------
-# Tab 6: nuovo cliente
+# Scheda 5: nuovo cliente
 # ---------------------------------------------------------------------------
 with tab_nuovo:
     st.markdown("Inserisci i dati di un nuovo cliente per sapere a quale segmento "
@@ -397,7 +429,8 @@ with tab_nuovo:
         if mancanti_n:
             st.error("Nel file mancano le colonne: " + ", ".join(mancanti_n))
         elif sconosciute:
-            st.error("Categorie non presenti nei dati: " + ", ".join(sorted(sconosciute)))
+            st.error("Categorie non presenti nei dati: "
+                     + ", ".join(sorted(sconosciute)))
         else:
             nuovi = nuovi.dropna(subset=richieste_n)
             esiti = assegna_nuovi_clienti(dati, ris, nuovi, peso, usa_log)
@@ -409,7 +442,7 @@ with tab_nuovo:
                                "nuovi_clienti_segmentati.csv", "text/csv")
 
 # ---------------------------------------------------------------------------
-# Tab 5: dati e validazione
+# Scheda 6: dati e validazione
 # ---------------------------------------------------------------------------
 with tab_dati:
     st.subheader("Statistiche descrittive dei dati")
@@ -420,9 +453,9 @@ with tab_dati:
                                 "25%": "1° quartile", "50%": "Mediana",
                                 "75%": "3° quartile", "max": "Massimo"}),
                  width="stretch")
-    fig = px.histogram(dati, x=st.selectbox("Distribuzione di", VARIABILI_NUMERICHE,
-                                            format_func=ETICHETTE.get, key="hist"),
-                       nbins=30, labels=ETICHETTE)
+    var_hist = st.selectbox("Distribuzione di", VARIABILI_NUMERICHE,
+                            format_func=ETICHETTE.get, key="hist")
+    fig = px.histogram(dati, x=var_hist, nbins=30, labels=ETICHETTE)
     fig.update_layout(height=320)
     st.plotly_chart(fig, width="stretch")
 
@@ -438,7 +471,7 @@ with tab_dati:
         st.dataframe(incrocio, width="stretch")
 
 # ---------------------------------------------------------------------------
-# Tab 6: analisi critica del metodo
+# Scheda 7: analisi critica del metodo
 # ---------------------------------------------------------------------------
 with tab_rob:
     st.subheader("1. Effetto della trasformazione logaritmica")
@@ -477,7 +510,8 @@ with tab_rob:
         rob = esegui_robustezza(st.session_state.get("rob_stab", False))
         fig = go.Figure()
         fig.add_trace(go.Scatter(x=rob["sovrapposizione"], y=rob["ari_k_atteso"],
-                                 mode="lines+markers", name="ARI con K = 5 fissato"))
+                                 mode="lines+markers",
+                                 name=f"ARI con K = {K_ATTESO} fissato"))
         fig.add_trace(go.Scatter(x=rob["sovrapposizione"], y=rob["ari_k_auto"],
                                  mode="lines+markers", name="ARI con K automatico"))
         if "ari_k_stabilita" in rob.columns:
@@ -492,18 +526,20 @@ with tab_rob:
                           xaxis_title="Livello di sovrapposizione dei profili",
                           yaxis_title="Valore dell'indice", legend_title_text="")
         st.plotly_chart(fig, width="stretch")
+        colonna = st.column_config.NumberColumn
         st.dataframe(
             rob, hide_index=True, width="stretch",
             column_config={
-                "sovrapposizione": st.column_config.NumberColumn("Sovrapposizione", format="%.2f"),
-                "k_corretto_%": st.column_config.NumberColumn("K = 5 scelto", format="%.0f %%"),
+                "sovrapposizione": colonna("Sovrapposizione", format="%.2f"),
+                "k_corretto_%": colonna(f"K = {K_ATTESO} scelto", format="%.0f %%"),
                 "k_scelti": "K scelti (5 seed)",
-                "silhouette": st.column_config.NumberColumn("Silhouette", format="%.3f"),
-                "ari_k_auto": st.column_config.NumberColumn("ARI, K automatico", format="%.3f"),
-                "ari_k_atteso": st.column_config.NumberColumn("ARI, K = 5", format="%.3f"),
-                "k_corretto_stab_%": st.column_config.NumberColumn("K = 5 scelto (stabilità)", format="%.0f %%"),
+                "silhouette": colonna("Silhouette", format="%.3f"),
+                "ari_k_auto": colonna("ARI, K automatico", format="%.3f"),
+                "ari_k_atteso": colonna(f"ARI, K = {K_ATTESO}", format="%.3f"),
+                "k_corretto_stab_%": colonna(f"K = {K_ATTESO} scelto (stabilità)",
+                                             format="%.0f %%"),
                 "k_scelti_stab": "K scelti dalla stabilità",
-                "ari_k_stabilita": st.column_config.NumberColumn("ARI, K da stabilità", format="%.3f"),
+                "ari_k_stabilita": colonna("ARI, K da stabilità", format="%.3f"),
             })
         st.caption("Lettura: quando i profili si sovrappongono, il silhouette "
                    "tende a scegliere meno gruppi di quelli reali e l'accordo "

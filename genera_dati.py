@@ -1,8 +1,7 @@
-"""
-genera_dati.py
---------------
+"""Generatore di dati sintetici per il project work PW 28.
+
 Genera un dataset SINTETICO e RIPRODUCIBILE di clienti di un'azienda digitale
-di servizi on-demand (PW 28 - Segmentazione automatica della clientela).
+di servizi on-demand (segmentazione automatica della clientela).
 
 Nessun dato personale: ogni cliente ha solo un codice anonimo (es. C0001).
 
@@ -34,12 +33,12 @@ from datetime import date, timedelta
 import numpy as np
 import pandas as pd
 
-# Seed fisso: con lo stesso seed si ottengono sempre gli stessi dati
+# Con lo stesso seed si ottengono sempre gli stessi dati
 SEED_PREDEFINITO = 42
 N_CLIENTI_PREDEFINITO = 500
 
-# Data fissa di "oggi" per i dati inventati: serve a rendere riproducibili le
-# date di iscrizione (stesso seed = stesse date).
+# "Oggi" fissato a mano: così le date di iscrizione non dipendono dal giorno in
+# cui si esegue il programma (stesso seed = stesse date).
 DATA_RIFERIMENTO = date(2026, 6, 30)
 
 ZONE = ["Nord-Ovest", "Nord-Est", "Centro", "Sud", "Isole"]
@@ -53,10 +52,10 @@ CATEGORIE = [
 ]
 
 # Profili nascosti: quota sul totale e parametri delle distribuzioni.
-# freq = (media, deviazione standard)      -> richieste in 6 mesi
-# spesa = (media, deviazione standard)     -> euro per richiesta
-# giorni = (minimo, massimo)               -> giorni dall'ultima richiesta
-# categorie = probabilità di ciascuna categoria (stesso ordine di CATEGORIE)
+#   freq      = (media, deviazione standard)  richieste in 6 mesi
+#   spesa     = (media, deviazione standard)  euro per richiesta
+#   giorni    = (minimo, massimo)             giorni dall'ultima richiesta
+#   categorie = probabilità di ciascuna categoria (stesso ordine di CATEGORIE)
 PROFILI = {
     "Fedeli alto valore": {
         "quota": 0.18,
@@ -99,14 +98,18 @@ PROFILI = {
 def genera_clienti(n_clienti: int = N_CLIENTI_PREDEFINITO,
                    seed: int = SEED_PREDEFINITO,
                    sovrapposizione: float = 1.0) -> pd.DataFrame:
-    """Restituisce un DataFrame con n_clienti clienti sintetici.
+    """Genera clienti sintetici a partire dai profili nascosti.
 
-    sovrapposizione: moltiplica la variabilità interna di ogni profilo.
-        1.0 = dati predefiniti; valori più alti rendono i profili sempre
-        più mescolati tra loro (usato nel test di robustezza).
+    Parametri:
+        n_clienti: numero di clienti da generare.
+        seed: seme del generatore casuale (stesso seed = stessi dati).
+        sovrapposizione: moltiplica la variabilità interna di ogni profilo.
+            1.0 = dati predefiniti; valori più alti rendono i profili sempre
+            più mescolati tra loro (usato nel test di robustezza).
 
-    La colonna 'profilo_nascosto' è inclusa per la sola validazione finale:
-    il clustering non la usa.
+    Restituisce:
+        DataFrame con una riga per cliente. La colonna 'profilo_nascosto' serve
+        solo alla validazione finale: il clustering non la usa.
     """
     rng = np.random.default_rng(seed)
 
@@ -117,9 +120,8 @@ def genera_clienti(n_clienti: int = N_CLIENTI_PREDEFINITO,
     # Ogni cliente riceve un profilo estratto secondo le quote
     profili = rng.choice(nomi_profili, size=n_clienti, p=quote)
 
-    # Zona e data di iscrizione usano un generatore separato: così le quattro
-    # variabili del clustering restano identiche a quelle della versione
-    # precedente (stesso seed = stessi gruppi).
+    # Zona e data di iscrizione usano un generatore separato: così le variabili
+    # usate dal clustering non cambiano se si modificano questi due campi.
     rng_extra = np.random.default_rng(seed + 1000)
 
     righe = []
@@ -169,6 +171,7 @@ def genera_clienti(n_clienti: int = N_CLIENTI_PREDEFINITO,
 
 
 def main() -> None:
+    """Interfaccia da terminale: genera i dati e scrive i due file CSV."""
     parser = argparse.ArgumentParser(description="Genera clienti sintetici.")
     parser.add_argument("--n", type=int, default=N_CLIENTI_PREDEFINITO,
                         help="numero di clienti (default 500)")
@@ -187,7 +190,8 @@ def main() -> None:
     print(f"Generati {len(df)} clienti (seed {args.seed}).")
     print("Salvati: dati_clienti.csv, dati_clienti_profili_nascosti.csv")
     print()
-    print(df[["frequenza", "spesa_media", "importo_totale", "giorni_ultima"]].describe().round(1))
+    colonne = ["frequenza", "spesa_media", "importo_totale", "giorni_ultima"]
+    print(df[colonne].describe().round(1))
 
 
 if __name__ == "__main__":
