@@ -6,11 +6,17 @@ di servizi on-demand (PW 28 - Segmentazione automatica della clientela).
 
 Nessun dato personale: ogni cliente ha solo un codice anonimo (es. C0001).
 
-Le quattro variabili richieste dalla traccia:
+Le variabili richieste dalla traccia:
+    - zona                 zona di residenza (area geografica, non un indirizzo)
+    - data_iscrizione      data di iscrizione al servizio
     - frequenza            numero di richieste negli ultimi 6 mesi
     - spesa_media          importo medio speso per richiesta (euro)
+    - importo_totale       importo totale speso nel periodo (frequenza x spesa media)
     - giorni_ultima        giorni trascorsi dall'ultima richiesta (recency)
     - categoria_preferita  categoria di servizio usata più spesso
+
+Il clustering usa solo frequenza, spesa media, giorni dall'ultima richiesta e
+categoria. Zona e data di iscrizione servono ai filtri della dashboard.
 
 Per rendere i dati realistici, ogni cliente viene generato a partire da un
 "profilo nascosto" (es. cliente fedele, cliente a rischio...). Il profilo NON
@@ -23,6 +29,7 @@ Uso da terminale:
 """
 
 import argparse
+from datetime import date, timedelta
 
 import numpy as np
 import pandas as pd
@@ -30,6 +37,13 @@ import pandas as pd
 # Seed fisso: con lo stesso seed si ottengono sempre gli stessi dati
 SEED_PREDEFINITO = 42
 N_CLIENTI_PREDEFINITO = 500
+
+# Data fissa di "oggi" per i dati inventati: serve a rendere riproducibili le
+# date di iscrizione (stesso seed = stesse date).
+DATA_RIFERIMENTO = date(2026, 6, 30)
+
+ZONE = ["Nord-Ovest", "Nord-Est", "Centro", "Sud", "Isole"]
+QUOTE_ZONE = [0.28, 0.20, 0.24, 0.20, 0.08]
 
 CATEGORIE = [
     "Pulizie domestiche",
@@ -103,6 +117,11 @@ def genera_clienti(n_clienti: int = N_CLIENTI_PREDEFINITO,
     # Ogni cliente riceve un profilo estratto secondo le quote
     profili = rng.choice(nomi_profili, size=n_clienti, p=quote)
 
+    # Zona e data di iscrizione usano un generatore separato: così le quattro
+    # variabili del clustering restano identiche a quelle della versione
+    # precedente (stesso seed = stessi gruppi).
+    rng_extra = np.random.default_rng(seed + 1000)
+
     righe = []
     for i, profilo in enumerate(profili, start=1):
         par = PROFILI[profilo]
@@ -124,10 +143,23 @@ def genera_clienti(n_clienti: int = N_CLIENTI_PREDEFINITO,
 
         categoria = rng.choice(CATEGORIE, p=par["categorie"])
 
+        # Un cliente non può aver fatto l'ultima richiesta prima di iscriversi:
+        # l'iscrizione è almeno giorni_ultima giorni fa. I clienti nuovi si sono
+        # iscritti da poco, gli altri anche un anno e mezzo prima.
+        if profilo == "Nuovi clienti":
+            anzianita = giorni_ultima + int(rng_extra.integers(0, 61))
+        else:
+            anzianita = giorni_ultima + int(rng_extra.integers(30, 541))
+        data_iscrizione = DATA_RIFERIMENTO - timedelta(days=anzianita)
+        zona = str(rng_extra.choice(ZONE, p=QUOTE_ZONE))
+
         righe.append({
             "id_cliente": f"C{i:04d}",
+            "zona": zona,
+            "data_iscrizione": data_iscrizione.isoformat(),
             "frequenza": frequenza,
             "spesa_media": spesa_media,
+            "importo_totale": round(frequenza * spesa_media, 2),
             "giorni_ultima": giorni_ultima,
             "categoria_preferita": categoria,
             "profilo_nascosto": profilo,
@@ -146,7 +178,7 @@ def main() -> None:
 
     df = genera_clienti(args.n, args.seed)
 
-    # File principale: solo le 4 variabili della traccia (+ codice anonimo)
+    # File principale: le variabili della traccia (+ codice anonimo)
     df.drop(columns="profilo_nascosto").to_csv("dati_clienti.csv", index=False)
     # File separato con i profili nascosti, usato solo per la validazione
     df[["id_cliente", "profilo_nascosto"]].to_csv(
@@ -155,7 +187,7 @@ def main() -> None:
     print(f"Generati {len(df)} clienti (seed {args.seed}).")
     print("Salvati: dati_clienti.csv, dati_clienti_profili_nascosti.csv")
     print()
-    print(df.drop(columns=["id_cliente", "profilo_nascosto"]).describe().round(1))
+    print(df[["frequenza", "spesa_media", "importo_totale", "giorni_ultima"]].describe().round(1))
 
 
 if __name__ == "__main__":

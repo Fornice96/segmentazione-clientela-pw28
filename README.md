@@ -9,16 +9,18 @@ Università Telematica Pegaso, A.A. 2026/2027.
 
 ## Cosa fa
 
-1. **Genera dati sintetici** di 500 clienti (nessun dato personale) con le quattro
-   variabili della traccia: frequenza delle richieste, spesa media, giorni dall'ultima
-   richiesta e categoria di servizio preferita.
+1. **Genera dati sintetici** di 500 clienti (nessun dato personale) con le variabili
+   della traccia: zona, data di iscrizione, frequenza delle richieste, spesa media,
+   importo totale, giorni dall'ultima richiesta e categoria di servizio preferita.
 2. **Prepara le variabili**: trasformazione logaritmica e standardizzazione delle
    variabili numeriche, codifica one-hot della categoria.
 3. **Sceglie il numero di gruppi K** confrontando tre criteri: metodo del gomito, silhouette score
    e stabilità della soluzione per ricampionamento.
 4. **Segmenta i clienti con K-means**, dà a ogni gruppo un nome leggibile e propone
    un'azione di marketing.
-5. **Mostra i risultati** in una dashboard Streamlit e verifica la qualità della
+5. **Mostra i risultati** in una dashboard Streamlit con filtri per zona, periodo di
+   iscrizione e categoria, e con una scheda per assegnare un nuovo cliente (da modulo o
+   da file CSV) a un segmento. Verifica la qualità della
    segmentazione sui profili usati per generare i dati (Adjusted Rand Index).
 6. **Mette alla prova il metodo**: confronto con e senza trasformazione logaritmica,
    test di robustezza su dati con gruppi sempre meno netti e confronto fra i due

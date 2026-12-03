@@ -1,501 +1,501 @@
-id_cliente,frequenza,spesa_media,giorni_ultima,categoria_preferita
-C0001,10,51.1,82,Assistenza tecnica
-C0002,8,35.76,33,Consegne a domicilio
-C0003,1,21.33,118,Pulizie domestiche
-C0004,6,55.45,155,Pulizie domestiche
-C0005,19,57.53,14,Benessere e cura persona
-C0006,1,24.82,36,Consegne a domicilio
-C0007,6,31.97,121,Benessere e cura persona
-C0008,12,55.22,106,Consegne a domicilio
-C0009,17,61.59,12,Assistenza tecnica
-C0010,8,48.33,17,Consegne a domicilio
-C0011,9,36.49,17,Benessere e cura persona
-C0012,1,13.56,115,Benessere e cura persona
-C0013,7,66.85,155,Pulizie domestiche
-C0014,7,53.1,109,Assistenza tecnica
-C0015,7,34.47,12,Pulizie domestiche
-C0016,5,47.1,33,Consegne a domicilio
-C0017,3,16.27,1,Pulizie domestiche
-C0018,14,88.71,2,Assistenza tecnica
-C0019,6,48.09,131,Consegne a domicilio
-C0020,8,57.95,75,Benessere e cura persona
-C0021,8,53.56,139,Assistenza tecnica
-C0022,7,35.97,31,Benessere e cura persona
-C0023,1,13.56,37,Benessere e cura persona
-C0024,2,14.17,73,Consegne a domicilio
-C0025,8,48.08,131,Consegne a domicilio
-C0026,8,30.41,33,Pulizie domestiche
-C0027,9,34.8,21,Benessere e cura persona
-C0028,20,103.72,10,Benessere e cura persona
-C0029,17,48.85,5,Benessere e cura persona
-C0030,5,58.57,167,Assistenza tecnica
-C0031,5,39.95,167,Benessere e cura persona
-C0032,1,19.25,97,Assistenza tecnica
-C0033,5,31.75,20,Consegne a domicilio
-C0034,10,43.93,29,Benessere e cura persona
-C0035,9,37.38,25,Consegne a domicilio
-C0036,7,46.33,7,Benessere e cura persona
-C0037,17,59.72,15,Pulizie domestiche
-C0038,8,30.61,6,Assistenza tecnica
-C0039,6,31.74,17,Pulizie domestiche
-C0040,6,67.41,150,Benessere e cura persona
-C0041,8,44.15,13,Pulizie domestiche
-C0042,1,15.94,100,Consegne a domicilio
-C0043,5,21.05,122,Benessere e cura persona
-C0044,7,26.51,15,Consegne a domicilio
-C0045,2,17.05,118,Pulizie domestiche
-C0046,8,32.07,88,Benessere e cura persona
-C0047,12,43.38,29,Pulizie domestiche
-C0048,9,28.15,17,Consegne a domicilio
-C0049,6,72.17,104,Consegne a domicilio
-C0050,13,93.81,3,Pulizie domestiche
-C0051,6,43.42,32,Consegne a domicilio
-C0052,11,84.74,6,Consegne a domicilio
-C0053,6,49.02,109,Consegne a domicilio
-C0054,8,43.73,93,Assistenza tecnica
-C0055,9,53.27,72,Consegne a domicilio
-C0056,9,54.19,100,Benessere e cura persona
-C0057,9,45.36,12,Assistenza tecnica
-C0058,3,52.5,16,Benessere e cura persona
-C0059,14,78.47,8,Assistenza tecnica
-C0060,20,78.12,3,Benessere e cura persona
-C0061,8,47.05,84,Benessere e cura persona
-C0062,6,35.74,6,Pulizie domestiche
-C0063,1,34.02,6,Consegne a domicilio
-C0064,7,37.63,122,Consegne a domicilio
-C0065,9,38.29,115,Consegne a domicilio
-C0066,2,52.77,5,Pulizie domestiche
-C0067,3,32.58,4,Consegne a domicilio
-C0068,6,29.49,5,Consegne a domicilio
-C0069,15,69.67,8,Pulizie domestiche
-C0070,3,30.03,13,Assistenza tecnica
-C0071,11,44.26,12,Pulizie domestiche
-C0072,6,45.58,33,Pulizie domestiche
-C0073,3,17.06,36,Pulizie domestiche
-C0074,10,48.46,33,Pulizie domestiche
-C0075,9,100.03,2,Assistenza tecnica
-C0076,4,42.79,22,Benessere e cura persona
-C0077,12,46.13,32,Benessere e cura persona
-C0078,7,46.41,148,Assistenza tecnica
-C0079,4,66.42,2,Benessere e cura persona
-C0080,9,57.68,106,Assistenza tecnica
-C0081,9,57.62,134,Pulizie domestiche
-C0082,9,27.73,14,Pulizie domestiche
-C0083,6,34.64,155,Assistenza tecnica
-C0084,20,88.83,11,Assistenza tecnica
-C0085,16,88.04,11,Pulizie domestiche
-C0086,16,65.46,11,Pulizie domestiche
-C0087,7,71.57,128,Pulizie domestiche
-C0088,8,42.35,23,Consegne a domicilio
-C0089,13,82.73,11,Assistenza tecnica
-C0090,3,49.7,2,Benessere e cura persona
-C0091,16,99.94,3,Benessere e cura persona
-C0092,7,39.86,93,Assistenza tecnica
-C0093,9,45.03,21,Consegne a domicilio
-C0094,8,32.05,27,Consegne a domicilio
-C0095,8,40.38,6,Consegne a domicilio
-C0096,6,42.46,150,Benessere e cura persona
-C0097,7,43.95,19,Benessere e cura persona
-C0098,15,106.57,3,Benessere e cura persona
-C0099,17,67.57,6,Benessere e cura persona
-C0100,2,18.15,80,Consegne a domicilio
-C0101,3,8.0,86,Consegne a domicilio
-C0102,5,45.44,149,Benessere e cura persona
-C0103,6,39.39,5,Assistenza tecnica
-C0104,2,27.53,54,Consegne a domicilio
-C0105,11,48.88,133,Consegne a domicilio
-C0106,13,60.22,109,Consegne a domicilio
-C0107,10,39.11,20,Pulizie domestiche
-C0108,8,44.23,19,Pulizie domestiche
-C0109,17,91.37,1,Benessere e cura persona
-C0110,1,10.79,67,Assistenza tecnica
-C0111,8,36.45,19,Pulizie domestiche
-C0112,7,37.32,11,Consegne a domicilio
-C0113,9,33.94,7,Assistenza tecnica
-C0114,1,21.5,20,Consegne a domicilio
-C0115,15,83.45,5,Benessere e cura persona
-C0116,3,12.44,119,Benessere e cura persona
-C0117,5,53.47,165,Assistenza tecnica
-C0118,2,29.55,100,Assistenza tecnica
-C0119,7,38.73,7,Pulizie domestiche
-C0120,3,36.89,6,Assistenza tecnica
-C0121,2,26.57,17,Assistenza tecnica
-C0122,7,69.06,110,Benessere e cura persona
-C0123,22,81.62,11,Pulizie domestiche
-C0124,6,35.99,8,Consegne a domicilio
-C0125,18,75.67,14,Benessere e cura persona
-C0126,3,51.35,15,Pulizie domestiche
-C0127,4,39.46,6,Benessere e cura persona
-C0128,14,82.51,15,Consegne a domicilio
-C0129,15,91.21,13,Pulizie domestiche
-C0130,2,50.38,9,Consegne a domicilio
-C0131,21,89.64,6,Pulizie domestiche
-C0132,2,22.7,88,Consegne a domicilio
-C0133,2,55.64,19,Consegne a domicilio
-C0134,9,39.15,23,Pulizie domestiche
-C0135,1,49.59,17,Consegne a domicilio
-C0136,17,92.16,12,Pulizie domestiche
-C0137,1,24.85,40,Consegne a domicilio
-C0138,2,49.9,16,Pulizie domestiche
-C0139,7,37.97,99,Pulizie domestiche
-C0140,12,81.16,10,Pulizie domestiche
-C0141,3,45.42,9,Assistenza tecnica
-C0142,2,52.4,4,Consegne a domicilio
-C0143,1,23.52,64,Consegne a domicilio
-C0144,2,50.56,14,Consegne a domicilio
-C0145,8,47.88,35,Pulizie domestiche
-C0146,5,44.65,31,Assistenza tecnica
-C0147,9,39.58,28,Consegne a domicilio
-C0148,3,66.53,14,Assistenza tecnica
-C0149,8,44.82,9,Consegne a domicilio
-C0150,16,97.36,11,Assistenza tecnica
-C0151,6,45.03,116,Pulizie domestiche
-C0152,2,21.35,77,Consegne a domicilio
-C0153,18,90.68,14,Pulizie domestiche
-C0154,1,25.14,7,Pulizie domestiche
-C0155,13,85.78,14,Pulizie domestiche
-C0156,8,54.08,97,Benessere e cura persona
-C0157,9,46.93,21,Benessere e cura persona
-C0158,3,50.43,140,Assistenza tecnica
-C0159,9,64.25,122,Assistenza tecnica
-C0160,8,43.66,110,Benessere e cura persona
-C0161,19,76.63,3,Benessere e cura persona
-C0162,1,22.87,124,Consegne a domicilio
-C0163,8,35.9,30,Benessere e cura persona
-C0164,18,70.67,4,Benessere e cura persona
-C0165,1,42.55,5,Consegne a domicilio
-C0166,5,53.78,28,Assistenza tecnica
-C0167,8,51.42,116,Consegne a domicilio
-C0168,10,44.52,129,Benessere e cura persona
-C0169,7,41.52,6,Assistenza tecnica
-C0170,3,17.61,67,Assistenza tecnica
-C0171,6,40.17,18,Pulizie domestiche
-C0172,2,60.83,20,Assistenza tecnica
-C0173,7,53.48,24,Pulizie domestiche
-C0174,2,18.31,41,Assistenza tecnica
-C0175,15,64.03,11,Pulizie domestiche
-C0176,15,76.06,13,Consegne a domicilio
-C0177,10,43.44,5,Benessere e cura persona
-C0178,2,25.9,130,Assistenza tecnica
-C0179,3,24.21,63,Consegne a domicilio
-C0180,8,56.24,116,Consegne a domicilio
-C0181,3,11.22,121,Consegne a domicilio
-C0182,3,25.44,113,Assistenza tecnica
-C0183,1,42.11,6,Benessere e cura persona
-C0184,10,39.11,9,Consegne a domicilio
-C0185,5,55.4,92,Consegne a domicilio
-C0186,7,47.79,70,Assistenza tecnica
-C0187,12,41.21,5,Benessere e cura persona
-C0188,13,81.05,3,Benessere e cura persona
-C0189,10,48.02,125,Consegne a domicilio
-C0190,8,41.29,27,Assistenza tecnica
-C0191,4,8.0,74,Consegne a domicilio
-C0192,8,47.52,11,Pulizie domestiche
-C0193,15,100.29,1,Pulizie domestiche
-C0194,3,19.36,114,Consegne a domicilio
-C0195,18,86.66,3,Benessere e cura persona
-C0196,9,63.73,14,Pulizie domestiche
-C0197,2,41.94,6,Assistenza tecnica
-C0198,1,30.29,105,Assistenza tecnica
-C0199,7,39.09,33,Consegne a domicilio
-C0200,8,34.02,23,Assistenza tecnica
-C0201,4,40.86,85,Consegne a domicilio
-C0202,2,11.4,71,Consegne a domicilio
-C0203,1,52.59,8,Pulizie domestiche
-C0204,15,90.48,1,Pulizie domestiche
-C0205,16,107.98,13,Benessere e cura persona
-C0206,10,57.47,19,Consegne a domicilio
-C0207,12,71.1,1,Pulizie domestiche
-C0208,4,44.17,91,Pulizie domestiche
-C0209,16,75.24,3,Pulizie domestiche
-C0210,1,72.38,7,Consegne a domicilio
-C0211,9,44.13,150,Benessere e cura persona
-C0212,1,28.46,18,Pulizie domestiche
-C0213,4,32.44,11,Assistenza tecnica
-C0214,10,54.93,156,Benessere e cura persona
-C0215,5,56.29,76,Benessere e cura persona
-C0216,8,56.79,102,Pulizie domestiche
-C0217,13,67.24,8,Benessere e cura persona
-C0218,16,89.91,8,Assistenza tecnica
-C0219,2,20.85,55,Consegne a domicilio
-C0220,11,33.99,10,Consegne a domicilio
-C0221,7,50.36,29,Benessere e cura persona
-C0222,1,42.94,13,Consegne a domicilio
-C0223,9,68.2,108,Assistenza tecnica
-C0224,1,14.86,79,Consegne a domicilio
-C0225,8,55.92,14,Assistenza tecnica
-C0226,2,21.98,50,Consegne a domicilio
-C0227,16,83.27,8,Benessere e cura persona
-C0228,3,52.12,17,Pulizie domestiche
-C0229,10,45.5,80,Assistenza tecnica
-C0230,16,76.0,14,Assistenza tecnica
-C0231,17,81.73,6,Benessere e cura persona
-C0232,4,48.37,28,Pulizie domestiche
-C0233,2,11.37,119,Consegne a domicilio
-C0234,3,47.04,18,Pulizie domestiche
-C0235,2,8.0,55,Benessere e cura persona
-C0236,4,42.06,124,Pulizie domestiche
-C0237,6,42.43,22,Pulizie domestiche
-C0238,8,59.05,107,Assistenza tecnica
-C0239,9,70.05,14,Pulizie domestiche
-C0240,15,67.3,7,Benessere e cura persona
-C0241,6,54.85,141,Benessere e cura persona
-C0242,7,54.51,100,Assistenza tecnica
-C0243,10,35.92,24,Consegne a domicilio
-C0244,1,47.75,14,Consegne a domicilio
-C0245,2,25.93,9,Pulizie domestiche
-C0246,1,12.63,48,Benessere e cura persona
-C0247,2,49.94,9,Pulizie domestiche
-C0248,9,63.69,35,Assistenza tecnica
-C0249,6,45.42,16,Consegne a domicilio
-C0250,6,60.48,6,Pulizie domestiche
-C0251,6,60.99,122,Pulizie domestiche
-C0252,3,11.54,121,Consegne a domicilio
-C0253,9,57.3,34,Consegne a domicilio
-C0254,7,38.72,9,Consegne a domicilio
-C0255,7,49.33,10,Consegne a domicilio
-C0256,6,54.52,167,Benessere e cura persona
-C0257,10,64.95,82,Benessere e cura persona
-C0258,18,91.07,11,Benessere e cura persona
-C0259,16,90.47,5,Consegne a domicilio
-C0260,2,62.68,11,Assistenza tecnica
-C0261,7,80.24,13,Pulizie domestiche
-C0262,7,64.99,109,Pulizie domestiche
-C0263,9,34.67,11,Assistenza tecnica
-C0264,14,91.93,14,Pulizie domestiche
-C0265,4,21.01,71,Benessere e cura persona
-C0266,12,102.74,8,Pulizie domestiche
-C0267,8,38.07,9,Consegne a domicilio
-C0268,17,94.78,3,Assistenza tecnica
-C0269,18,78.72,13,Benessere e cura persona
-C0270,20,105.52,10,Pulizie domestiche
-C0271,23,99.93,10,Pulizie domestiche
-C0272,15,81.86,15,Pulizie domestiche
-C0273,20,87.72,3,Consegne a domicilio
-C0274,3,52.86,14,Pulizie domestiche
-C0275,6,38.85,153,Assistenza tecnica
-C0276,8,41.33,8,Consegne a domicilio
-C0277,2,32.02,20,Consegne a domicilio
-C0278,2,28.31,10,Pulizie domestiche
-C0279,2,19.45,92,Consegne a domicilio
-C0280,2,15.03,129,Pulizie domestiche
-C0281,18,83.42,12,Consegne a domicilio
-C0282,8,60.4,29,Assistenza tecnica
-C0283,12,44.86,29,Benessere e cura persona
-C0284,6,45.68,25,Benessere e cura persona
-C0285,2,29.56,10,Pulizie domestiche
-C0286,4,42.88,19,Pulizie domestiche
-C0287,16,51.09,4,Pulizie domestiche
-C0288,12,30.34,32,Pulizie domestiche
-C0289,4,50.4,7,Benessere e cura persona
-C0290,17,96.66,8,Pulizie domestiche
-C0291,3,11.13,112,Consegne a domicilio
-C0292,14,84.66,3,Assistenza tecnica
-C0293,1,16.23,75,Assistenza tecnica
-C0294,13,95.68,8,Consegne a domicilio
-C0295,1,14.88,67,Consegne a domicilio
-C0296,2,20.49,69,Consegne a domicilio
-C0297,2,27.99,52,Consegne a domicilio
-C0298,8,60.75,97,Consegne a domicilio
-C0299,4,52.52,75,Assistenza tecnica
-C0300,6,26.79,163,Benessere e cura persona
-C0301,2,47.19,154,Assistenza tecnica
-C0302,19,102.98,14,Pulizie domestiche
-C0303,1,52.41,10,Assistenza tecnica
-C0304,3,31.02,9,Pulizie domestiche
-C0305,1,21.75,41,Benessere e cura persona
-C0306,11,39.91,31,Consegne a domicilio
-C0307,8,41.16,30,Benessere e cura persona
-C0308,3,40.36,131,Consegne a domicilio
-C0309,9,29.46,28,Benessere e cura persona
-C0310,15,64.36,1,Assistenza tecnica
-C0311,7,48.17,11,Consegne a domicilio
-C0312,7,43.12,30,Assistenza tecnica
-C0313,6,34.48,34,Benessere e cura persona
-C0314,8,47.84,13,Consegne a domicilio
-C0315,8,40.24,23,Consegne a domicilio
-C0316,5,31.9,28,Pulizie domestiche
-C0317,10,24.29,32,Pulizie domestiche
-C0318,7,56.6,73,Pulizie domestiche
-C0319,8,29.03,9,Pulizie domestiche
-C0320,1,15.72,70,Consegne a domicilio
-C0321,1,17.13,105,Benessere e cura persona
-C0322,2,48.85,14,Benessere e cura persona
-C0323,11,33.46,7,Pulizie domestiche
-C0324,3,27.94,16,Pulizie domestiche
-C0325,3,20.54,53,Benessere e cura persona
-C0326,6,53.46,150,Consegne a domicilio
-C0327,7,50.94,72,Consegne a domicilio
-C0328,5,23.68,19,Consegne a domicilio
-C0329,5,56.93,149,Assistenza tecnica
-C0330,10,43.54,24,Benessere e cura persona
-C0331,2,69.09,122,Benessere e cura persona
-C0332,6,35.35,6,Assistenza tecnica
-C0333,7,53.4,86,Assistenza tecnica
-C0334,3,18.04,125,Consegne a domicilio
-C0335,12,92.55,3,Pulizie domestiche
-C0336,3,27.09,15,Consegne a domicilio
-C0337,16,102.54,13,Benessere e cura persona
-C0338,6,65.27,109,Assistenza tecnica
-C0339,15,81.45,12,Benessere e cura persona
-C0340,1,21.76,53,Benessere e cura persona
-C0341,23,68.5,6,Consegne a domicilio
-C0342,3,14.52,96,Consegne a domicilio
-C0343,7,53.38,122,Consegne a domicilio
-C0344,1,46.62,16,Consegne a domicilio
-C0345,7,30.62,93,Assistenza tecnica
-C0346,6,46.63,131,Consegne a domicilio
-C0347,1,15.31,93,Pulizie domestiche
-C0348,9,37.69,20,Pulizie domestiche
-C0349,2,55.48,18,Assistenza tecnica
-C0350,16,64.27,1,Benessere e cura persona
-C0351,2,30.01,11,Assistenza tecnica
-C0352,23,58.93,8,Pulizie domestiche
-C0353,1,39.08,3,Assistenza tecnica
-C0354,2,67.83,13,Consegne a domicilio
-C0355,9,50.2,5,Benessere e cura persona
-C0356,1,52.69,18,Pulizie domestiche
-C0357,5,51.52,138,Consegne a domicilio
-C0358,8,33.94,163,Pulizie domestiche
-C0359,1,37.05,2,Pulizie domestiche
-C0360,2,33.71,20,Assistenza tecnica
-C0361,2,18.19,74,Consegne a domicilio
-C0362,15,63.37,14,Consegne a domicilio
-C0363,19,64.47,2,Benessere e cura persona
-C0364,16,79.17,3,Pulizie domestiche
-C0365,8,34.26,166,Benessere e cura persona
-C0366,7,44.51,26,Consegne a domicilio
-C0367,9,40.71,135,Consegne a domicilio
-C0368,6,63.19,161,Assistenza tecnica
-C0369,11,60.14,9,Pulizie domestiche
-C0370,1,14.11,94,Consegne a domicilio
-C0371,5,37.38,75,Pulizie domestiche
-C0372,10,34.66,17,Assistenza tecnica
-C0373,7,42.58,34,Consegne a domicilio
-C0374,10,44.38,19,Consegne a domicilio
-C0375,17,68.18,15,Pulizie domestiche
-C0376,16,48.45,12,Benessere e cura persona
-C0377,3,24.06,127,Consegne a domicilio
-C0378,9,50.12,34,Pulizie domestiche
-C0379,8,44.19,16,Assistenza tecnica
-C0380,6,46.07,147,Pulizie domestiche
-C0381,1,39.68,9,Consegne a domicilio
-C0382,2,15.95,95,Assistenza tecnica
-C0383,3,55.72,165,Assistenza tecnica
-C0384,10,26.38,20,Pulizie domestiche
-C0385,9,41.94,26,Consegne a domicilio
-C0386,3,22.66,60,Consegne a domicilio
-C0387,6,24.71,110,Consegne a domicilio
-C0388,3,13.6,124,Consegne a domicilio
-C0389,19,108.38,7,Benessere e cura persona
-C0390,3,18.29,129,Consegne a domicilio
-C0391,8,56.94,87,Assistenza tecnica
-C0392,15,107.17,8,Pulizie domestiche
-C0393,1,45.13,9,Benessere e cura persona
-C0394,4,25.55,89,Assistenza tecnica
-C0395,13,79.23,15,Pulizie domestiche
-C0396,8,39.61,14,Pulizie domestiche
-C0397,8,41.7,151,Benessere e cura persona
-C0398,9,30.82,5,Consegne a domicilio
-C0399,6,53.3,19,Benessere e cura persona
-C0400,8,40.33,29,Benessere e cura persona
-C0401,7,43.88,32,Assistenza tecnica
-C0402,1,12.03,54,Benessere e cura persona
-C0403,3,58.76,163,Consegne a domicilio
-C0404,11,95.87,8,Pulizie domestiche
-C0405,2,18.51,66,Consegne a domicilio
-C0406,1,19.0,77,Assistenza tecnica
-C0407,9,50.2,31,Assistenza tecnica
-C0408,1,16.67,80,Consegne a domicilio
-C0409,11,91.8,2,Benessere e cura persona
-C0410,1,23.36,51,Benessere e cura persona
-C0411,7,57.43,122,Pulizie domestiche
-C0412,7,44.36,166,Benessere e cura persona
-C0413,14,92.65,12,Benessere e cura persona
-C0414,3,8.0,42,Consegne a domicilio
-C0415,19,80.24,10,Pulizie domestiche
-C0416,10,26.63,27,Consegne a domicilio
-C0417,16,67.11,14,Benessere e cura persona
-C0418,9,58.79,167,Consegne a domicilio
-C0419,7,35.09,21,Pulizie domestiche
-C0420,4,17.83,105,Assistenza tecnica
-C0421,6,40.38,118,Consegne a domicilio
-C0422,12,52.29,14,Pulizie domestiche
-C0423,11,73.72,13,Pulizie domestiche
-C0424,22,85.85,6,Pulizie domestiche
-C0425,1,37.15,15,Benessere e cura persona
-C0426,9,35.57,122,Assistenza tecnica
-C0427,7,43.31,26,Pulizie domestiche
-C0428,2,14.33,81,Pulizie domestiche
-C0429,17,83.67,4,Consegne a domicilio
-C0430,7,46.32,114,Pulizie domestiche
-C0431,4,11.3,66,Consegne a domicilio
-C0432,7,68.9,135,Assistenza tecnica
-C0433,7,43.27,70,Assistenza tecnica
-C0434,1,16.55,71,Consegne a domicilio
-C0435,14,72.91,12,Benessere e cura persona
-C0436,9,43.85,8,Assistenza tecnica
-C0437,16,90.88,12,Assistenza tecnica
-C0438,1,71.57,16,Pulizie domestiche
-C0439,6,55.21,124,Consegne a domicilio
-C0440,9,48.87,84,Assistenza tecnica
-C0441,3,21.13,35,Benessere e cura persona
-C0442,18,84.85,8,Benessere e cura persona
-C0443,7,49.66,74,Consegne a domicilio
-C0444,9,42.12,7,Benessere e cura persona
-C0445,8,41.44,27,Consegne a domicilio
-C0446,8,18.78,156,Consegne a domicilio
-C0447,2,24.54,56,Consegne a domicilio
-C0448,2,46.36,4,Pulizie domestiche
-C0449,15,99.95,8,Pulizie domestiche
-C0450,3,52.92,14,Assistenza tecnica
-C0451,14,64.31,2,Assistenza tecnica
-C0452,2,18.51,116,Consegne a domicilio
-C0453,9,35.3,125,Consegne a domicilio
-C0454,17,93.75,2,Benessere e cura persona
-C0455,11,75.96,7,Benessere e cura persona
-C0456,11,44.18,27,Consegne a domicilio
-C0457,2,17.14,78,Pulizie domestiche
-C0458,9,40.43,24,Pulizie domestiche
-C0459,4,26.27,103,Pulizie domestiche
-C0460,6,34.57,97,Consegne a domicilio
-C0461,2,19.13,7,Pulizie domestiche
-C0462,17,67.69,5,Benessere e cura persona
-C0463,3,21.89,39,Consegne a domicilio
-C0464,7,45.74,20,Assistenza tecnica
-C0465,3,46.58,4,Assistenza tecnica
-C0466,9,60.45,113,Benessere e cura persona
-C0467,3,68.52,114,Pulizie domestiche
-C0468,1,21.86,108,Assistenza tecnica
-C0469,14,106.01,8,Pulizie domestiche
-C0470,2,49.69,18,Pulizie domestiche
-C0471,10,43.59,35,Consegne a domicilio
-C0472,8,42.86,17,Benessere e cura persona
-C0473,18,93.33,12,Consegne a domicilio
-C0474,16,84.58,8,Pulizie domestiche
-C0475,12,37.81,22,Benessere e cura persona
-C0476,8,60.7,17,Assistenza tecnica
-C0477,9,35.61,10,Consegne a domicilio
-C0478,3,48.83,3,Assistenza tecnica
-C0479,7,46.01,164,Assistenza tecnica
-C0480,7,36.45,8,Consegne a domicilio
-C0481,10,39.08,20,Consegne a domicilio
-C0482,9,35.23,20,Benessere e cura persona
-C0483,2,52.21,6,Assistenza tecnica
-C0484,9,36.05,15,Pulizie domestiche
-C0485,13,104.52,4,Benessere e cura persona
-C0486,10,64.5,19,Benessere e cura persona
-C0487,7,37.07,15,Consegne a domicilio
-C0488,7,32.27,16,Benessere e cura persona
-C0489,2,50.77,13,Pulizie domestiche
-C0490,2,70.45,2,Assistenza tecnica
-C0491,3,37.97,159,Benessere e cura persona
-C0492,7,44.38,145,Consegne a domicilio
-C0493,8,58.71,154,Consegne a domicilio
-C0494,8,43.38,6,Pulizie domestiche
-C0495,7,50.17,103,Consegne a domicilio
-C0496,1,42.88,8,Consegne a domicilio
-C0497,9,50.65,14,Benessere e cura persona
-C0498,2,52.33,11,Consegne a domicilio
-C0499,10,49.84,29,Pulizie domestiche
-C0500,1,45.17,10,Assistenza tecnica
+id_cliente,zona,data_iscrizione,frequenza,spesa_media,importo_totale,giorni_ultima,categoria_preferita
+C0001,Nord-Est,2025-02-18,10,51.1,511.0,82,Assistenza tecnica
+C0002,Centro,2025-10-28,8,35.76,286.08,33,Consegne a domicilio
+C0003,Nord-Ovest,2025-06-09,1,21.33,21.33,118,Pulizie domestiche
+C0004,Centro,2024-12-11,6,55.45,332.7,155,Pulizie domestiche
+C0005,Centro,2026-02-05,19,57.53,1093.07,14,Benessere e cura persona
+C0006,Nord-Ovest,2025-07-26,1,24.82,24.82,36,Consegne a domicilio
+C0007,Nord-Ovest,2025-02-20,6,31.97,191.82,121,Benessere e cura persona
+C0008,Sud,2026-02-07,12,55.22,662.64,106,Consegne a domicilio
+C0009,Nord-Ovest,2026-03-27,17,61.59,1047.03,12,Assistenza tecnica
+C0010,Nord-Est,2025-02-11,8,48.33,386.64,17,Consegne a domicilio
+C0011,Isole,2026-04-24,9,36.49,328.41,17,Benessere e cura persona
+C0012,Centro,2024-11-28,1,13.56,13.56,115,Benessere e cura persona
+C0013,Centro,2025-04-30,7,66.85,467.95,155,Pulizie domestiche
+C0014,Sud,2025-09-02,7,53.1,371.7,109,Assistenza tecnica
+C0015,Nord-Ovest,2026-01-15,7,34.47,241.29,12,Pulizie domestiche
+C0016,Centro,2026-02-02,5,47.1,235.5,33,Consegne a domicilio
+C0017,Sud,2026-05-28,3,16.27,48.81,1,Pulizie domestiche
+C0018,Nord-Est,2026-04-08,14,88.71,1241.94,2,Assistenza tecnica
+C0019,Sud,2025-07-10,6,48.09,288.54,131,Consegne a domicilio
+C0020,Centro,2025-01-27,8,57.95,463.6,75,Benessere e cura persona
+C0021,Centro,2025-04-06,8,53.56,428.48,139,Assistenza tecnica
+C0022,Nord-Est,2025-12-15,7,35.97,251.79,31,Benessere e cura persona
+C0023,Sud,2026-04-02,1,13.56,13.56,37,Benessere e cura persona
+C0024,Sud,2025-04-03,2,14.17,28.34,73,Consegne a domicilio
+C0025,Sud,2024-09-20,8,48.08,384.64,131,Consegne a domicilio
+C0026,Nord-Ovest,2025-10-05,8,30.41,243.28,33,Pulizie domestiche
+C0027,Nord-Ovest,2026-02-02,9,34.8,313.2,21,Benessere e cura persona
+C0028,Sud,2025-10-10,20,103.72,2074.4,10,Benessere e cura persona
+C0029,Centro,2025-02-09,17,48.85,830.45,5,Benessere e cura persona
+C0030,Nord-Est,2024-10-31,5,58.57,292.85,167,Assistenza tecnica
+C0031,Sud,2025-02-13,5,39.95,199.75,167,Benessere e cura persona
+C0032,Sud,2025-02-06,1,19.25,19.25,97,Assistenza tecnica
+C0033,Nord-Est,2025-03-02,5,31.75,158.75,20,Consegne a domicilio
+C0034,Isole,2025-12-10,10,43.93,439.3,29,Benessere e cura persona
+C0035,Nord-Ovest,2025-10-19,9,37.38,336.42,25,Consegne a domicilio
+C0036,Nord-Ovest,2025-12-21,7,46.33,324.31,7,Benessere e cura persona
+C0037,Nord-Ovest,2025-06-05,17,59.72,1015.24,15,Pulizie domestiche
+C0038,Isole,2025-06-18,8,30.61,244.88,6,Assistenza tecnica
+C0039,Isole,2026-04-28,6,31.74,190.44,17,Pulizie domestiche
+C0040,Nord-Ovest,2024-08-31,6,67.41,404.46,150,Benessere e cura persona
+C0041,Nord-Ovest,2025-02-18,8,44.15,353.2,13,Pulizie domestiche
+C0042,Nord-Ovest,2026-01-13,1,15.94,15.94,100,Consegne a domicilio
+C0043,Sud,2025-06-30,5,21.05,105.25,122,Benessere e cura persona
+C0044,Centro,2025-11-04,7,26.51,185.57,15,Consegne a domicilio
+C0045,Isole,2024-11-11,2,17.05,34.1,118,Pulizie domestiche
+C0046,Nord-Ovest,2026-02-14,8,32.07,256.56,88,Benessere e cura persona
+C0047,Nord-Est,2025-07-17,12,43.38,520.56,29,Pulizie domestiche
+C0048,Centro,2025-05-02,9,28.15,253.35,17,Consegne a domicilio
+C0049,Sud,2025-07-28,6,72.17,433.02,104,Consegne a domicilio
+C0050,Isole,2026-05-21,13,93.81,1219.53,3,Pulizie domestiche
+C0051,Centro,2025-05-12,6,43.42,260.52,32,Consegne a domicilio
+C0052,Nord-Est,2025-04-27,11,84.74,932.14,6,Consegne a domicilio
+C0053,Sud,2025-06-20,6,49.02,294.12,109,Consegne a domicilio
+C0054,Nord-Ovest,2025-11-09,8,43.73,349.84,93,Assistenza tecnica
+C0055,Sud,2025-01-30,9,53.27,479.43,72,Consegne a domicilio
+C0056,Nord-Ovest,2026-01-18,9,54.19,487.71,100,Benessere e cura persona
+C0057,Isole,2026-03-02,9,45.36,408.24,12,Assistenza tecnica
+C0058,Centro,2026-06-07,3,52.5,157.5,16,Benessere e cura persona
+C0059,Sud,2025-01-28,14,78.47,1098.58,8,Assistenza tecnica
+C0060,Centro,2025-07-25,20,78.12,1562.4,3,Benessere e cura persona
+C0061,Isole,2025-09-29,8,47.05,376.4,84,Benessere e cura persona
+C0062,Centro,2025-10-18,6,35.74,214.44,6,Pulizie domestiche
+C0063,Nord-Ovest,2026-05-05,1,34.02,34.02,6,Consegne a domicilio
+C0064,Centro,2025-05-18,7,37.63,263.41,122,Consegne a domicilio
+C0065,Nord-Ovest,2025-11-20,9,38.29,344.61,115,Consegne a domicilio
+C0066,Centro,2026-06-08,2,52.77,105.54,5,Pulizie domestiche
+C0067,Nord-Est,2026-06-15,3,32.58,97.74,4,Consegne a domicilio
+C0068,Centro,2025-09-06,6,29.49,176.94,5,Consegne a domicilio
+C0069,Nord-Est,2025-05-07,15,69.67,1045.05,8,Pulizie domestiche
+C0070,Sud,2026-05-13,3,30.03,90.09,13,Assistenza tecnica
+C0071,Centro,2025-02-24,11,44.26,486.86,12,Pulizie domestiche
+C0072,Centro,2024-12-20,6,45.58,273.48,33,Pulizie domestiche
+C0073,Isole,2026-04-11,3,17.06,51.18,36,Pulizie domestiche
+C0074,Centro,2025-03-07,10,48.46,484.6,33,Pulizie domestiche
+C0075,Nord-Est,2025-02-19,9,100.03,900.27,2,Assistenza tecnica
+C0076,Sud,2026-04-11,4,42.79,171.16,22,Benessere e cura persona
+C0077,Centro,2025-06-03,12,46.13,553.56,32,Benessere e cura persona
+C0078,Centro,2025-08-26,7,46.41,324.87,148,Assistenza tecnica
+C0079,Isole,2026-05-14,4,66.42,265.68,2,Benessere e cura persona
+C0080,Centro,2025-02-04,9,57.68,519.12,106,Assistenza tecnica
+C0081,Nord-Ovest,2025-07-09,9,57.62,518.58,134,Pulizie domestiche
+C0082,Nord-Ovest,2025-09-16,9,27.73,249.57,14,Pulizie domestiche
+C0083,Centro,2025-11-22,6,34.64,207.84,155,Assistenza tecnica
+C0084,Sud,2025-03-28,20,88.83,1776.6,11,Assistenza tecnica
+C0085,Nord-Ovest,2025-07-05,16,88.04,1408.64,11,Pulizie domestiche
+C0086,Nord-Ovest,2025-01-20,16,65.46,1047.36,11,Pulizie domestiche
+C0087,Sud,2025-12-27,7,71.57,500.99,128,Pulizie domestiche
+C0088,Nord-Ovest,2025-02-16,8,42.35,338.8,23,Consegne a domicilio
+C0089,Nord-Est,2025-04-28,13,82.73,1075.49,11,Assistenza tecnica
+C0090,Centro,2026-05-16,3,49.7,149.1,2,Benessere e cura persona
+C0091,Centro,2025-01-17,16,99.94,1599.04,3,Benessere e cura persona
+C0092,Centro,2025-08-12,7,39.86,279.02,93,Assistenza tecnica
+C0093,Nord-Est,2025-02-10,9,45.03,405.27,21,Consegne a domicilio
+C0094,Nord-Ovest,2025-04-08,8,32.05,256.4,27,Consegne a domicilio
+C0095,Nord-Ovest,2026-02-01,8,40.38,323.04,6,Consegne a domicilio
+C0096,Centro,2024-12-09,6,42.46,254.76,150,Benessere e cura persona
+C0097,Sud,2025-07-17,7,43.95,307.65,19,Benessere e cura persona
+C0098,Nord-Ovest,2025-03-31,15,106.57,1598.55,3,Benessere e cura persona
+C0099,Nord-Ovest,2025-04-04,17,67.57,1148.69,6,Benessere e cura persona
+C0100,Centro,2024-11-10,2,18.15,36.3,80,Consegne a domicilio
+C0101,Nord-Est,2025-06-25,3,8.0,24.0,86,Consegne a domicilio
+C0102,Centro,2025-06-03,5,45.44,227.2,149,Benessere e cura persona
+C0103,Nord-Ovest,2025-06-18,6,39.39,236.34,5,Assistenza tecnica
+C0104,Centro,2026-02-06,2,27.53,55.06,54,Consegne a domicilio
+C0105,Isole,2025-12-07,11,48.88,537.68,133,Consegne a domicilio
+C0106,Nord-Ovest,2025-08-14,13,60.22,782.86,109,Consegne a domicilio
+C0107,Nord-Ovest,2025-08-11,10,39.11,391.1,20,Pulizie domestiche
+C0108,Centro,2026-04-20,8,44.23,353.84,19,Pulizie domestiche
+C0109,Sud,2025-02-13,17,91.37,1553.29,1,Benessere e cura persona
+C0110,Nord-Est,2025-12-22,1,10.79,10.79,67,Assistenza tecnica
+C0111,Isole,2025-08-17,8,36.45,291.6,19,Pulizie domestiche
+C0112,Nord-Est,2025-04-12,7,37.32,261.24,11,Consegne a domicilio
+C0113,Centro,2025-07-28,9,33.94,305.46,7,Assistenza tecnica
+C0114,Nord-Est,2026-05-17,1,21.5,21.5,20,Consegne a domicilio
+C0115,Sud,2025-05-28,15,83.45,1251.75,5,Benessere e cura persona
+C0116,Nord-Est,2025-12-10,3,12.44,37.32,119,Benessere e cura persona
+C0117,Centro,2025-09-26,5,53.47,267.35,165,Assistenza tecnica
+C0118,Isole,2025-03-06,2,29.55,59.1,100,Assistenza tecnica
+C0119,Nord-Ovest,2026-01-07,7,38.73,271.11,7,Pulizie domestiche
+C0120,Nord-Est,2026-05-26,3,36.89,110.67,6,Assistenza tecnica
+C0121,Nord-Est,2026-06-01,2,26.57,53.14,17,Assistenza tecnica
+C0122,Sud,2025-05-02,7,69.06,483.42,110,Benessere e cura persona
+C0123,Centro,2026-04-23,22,81.62,1795.64,11,Pulizie domestiche
+C0124,Nord-Ovest,2025-07-24,6,35.99,215.94,8,Consegne a domicilio
+C0125,Nord-Est,2024-12-30,18,75.67,1362.06,14,Benessere e cura persona
+C0126,Nord-Ovest,2026-04-18,3,51.35,154.05,15,Pulizie domestiche
+C0127,Sud,2025-05-13,4,39.46,157.84,6,Benessere e cura persona
+C0128,Nord-Ovest,2026-04-07,14,82.51,1155.14,15,Consegne a domicilio
+C0129,Sud,2026-02-22,15,91.21,1368.15,13,Pulizie domestiche
+C0130,Sud,2026-05-02,2,50.38,100.76,9,Consegne a domicilio
+C0131,Centro,2026-01-31,21,89.64,1882.44,6,Pulizie domestiche
+C0132,Nord-Ovest,2025-05-01,2,22.7,45.4,88,Consegne a domicilio
+C0133,Centro,2026-05-29,2,55.64,111.28,19,Consegne a domicilio
+C0134,Nord-Ovest,2026-04-17,9,39.15,352.35,23,Pulizie domestiche
+C0135,Centro,2026-05-13,1,49.59,49.59,17,Consegne a domicilio
+C0136,Isole,2026-05-09,17,92.16,1566.72,12,Pulizie domestiche
+C0137,Nord-Ovest,2025-09-14,1,24.85,24.85,40,Consegne a domicilio
+C0138,Sud,2026-06-01,2,49.9,99.8,16,Pulizie domestiche
+C0139,Nord-Est,2024-12-14,7,37.97,265.79,99,Pulizie domestiche
+C0140,Nord-Ovest,2025-08-19,12,81.16,973.92,10,Pulizie domestiche
+C0141,Sud,2026-05-31,3,45.42,136.26,9,Assistenza tecnica
+C0142,Isole,2026-05-17,2,52.4,104.8,4,Consegne a domicilio
+C0143,Isole,2025-12-03,1,23.52,23.52,64,Consegne a domicilio
+C0144,Nord-Est,2026-05-30,2,50.56,101.12,14,Consegne a domicilio
+C0145,Nord-Ovest,2025-05-30,8,47.88,383.04,35,Pulizie domestiche
+C0146,Nord-Est,2026-04-20,5,44.65,223.25,31,Assistenza tecnica
+C0147,Centro,2025-06-28,9,39.58,356.22,28,Consegne a domicilio
+C0148,Nord-Ovest,2026-06-11,3,66.53,199.59,14,Assistenza tecnica
+C0149,Centro,2025-10-29,8,44.82,358.56,9,Consegne a domicilio
+C0150,Nord-Ovest,2026-04-23,16,97.36,1557.76,11,Assistenza tecnica
+C0151,Nord-Ovest,2025-06-24,6,45.03,270.18,116,Pulizie domestiche
+C0152,Nord-Ovest,2025-02-05,2,21.35,42.7,77,Consegne a domicilio
+C0153,Sud,2026-01-09,18,90.68,1632.24,14,Pulizie domestiche
+C0154,Nord-Ovest,2026-05-26,1,25.14,25.14,7,Pulizie domestiche
+C0155,Nord-Ovest,2026-01-15,13,85.78,1115.14,14,Pulizie domestiche
+C0156,Nord-Ovest,2026-01-23,8,54.08,432.64,97,Benessere e cura persona
+C0157,Nord-Ovest,2025-09-20,9,46.93,422.37,21,Benessere e cura persona
+C0158,Centro,2025-01-10,3,50.43,151.29,140,Assistenza tecnica
+C0159,Sud,2025-12-11,9,64.25,578.25,122,Assistenza tecnica
+C0160,Nord-Est,2026-01-24,8,43.66,349.28,110,Benessere e cura persona
+C0161,Nord-Est,2026-05-24,19,76.63,1455.97,3,Benessere e cura persona
+C0162,Nord-Est,2025-10-27,1,22.87,22.87,124,Consegne a domicilio
+C0163,Centro,2025-04-19,8,35.9,287.2,30,Benessere e cura persona
+C0164,Centro,2025-11-06,18,70.67,1272.06,4,Benessere e cura persona
+C0165,Centro,2026-05-04,1,42.55,42.55,5,Consegne a domicilio
+C0166,Sud,2026-03-03,5,53.78,268.9,28,Assistenza tecnica
+C0167,Centro,2025-04-27,8,51.42,411.36,116,Consegne a domicilio
+C0168,Centro,2025-03-01,10,44.52,445.2,129,Benessere e cura persona
+C0169,Centro,2025-05-02,7,41.52,290.64,6,Assistenza tecnica
+C0170,Sud,2026-02-03,3,17.61,52.83,67,Assistenza tecnica
+C0171,Centro,2026-02-11,6,40.17,241.02,18,Pulizie domestiche
+C0172,Centro,2026-04-26,2,60.83,121.66,20,Assistenza tecnica
+C0173,Centro,2025-08-31,7,53.48,374.36,24,Pulizie domestiche
+C0174,Sud,2026-03-09,2,18.31,36.62,41,Assistenza tecnica
+C0175,Sud,2026-05-05,15,64.03,960.45,11,Pulizie domestiche
+C0176,Sud,2025-04-25,15,76.06,1140.9,13,Consegne a domicilio
+C0177,Centro,2025-12-02,10,43.44,434.4,5,Benessere e cura persona
+C0178,Nord-Est,2025-12-07,2,25.9,51.8,130,Assistenza tecnica
+C0179,Nord-Ovest,2025-05-11,3,24.21,72.63,63,Consegne a domicilio
+C0180,Isole,2025-08-20,8,56.24,449.92,116,Consegne a domicilio
+C0181,Centro,2025-08-12,3,11.22,33.66,121,Consegne a domicilio
+C0182,Nord-Ovest,2025-05-08,3,25.44,76.32,113,Assistenza tecnica
+C0183,Nord-Est,2026-06-11,1,42.11,42.11,6,Benessere e cura persona
+C0184,Centro,2025-11-03,10,39.11,391.1,9,Consegne a domicilio
+C0185,Sud,2026-01-24,5,55.4,277.0,92,Consegne a domicilio
+C0186,Centro,2025-12-11,7,47.79,334.53,70,Assistenza tecnica
+C0187,Isole,2025-01-21,12,41.21,494.52,5,Benessere e cura persona
+C0188,Sud,2025-04-15,13,81.05,1053.65,3,Benessere e cura persona
+C0189,Sud,2025-10-27,10,48.02,480.2,125,Consegne a domicilio
+C0190,Centro,2025-10-19,8,41.29,330.32,27,Assistenza tecnica
+C0191,Nord-Ovest,2025-12-11,4,8.0,32.0,74,Consegne a domicilio
+C0192,Nord-Est,2026-04-02,8,47.52,380.16,11,Pulizie domestiche
+C0193,Centro,2025-08-10,15,100.29,1504.35,1,Pulizie domestiche
+C0194,Nord-Ovest,2025-12-09,3,19.36,58.08,114,Consegne a domicilio
+C0195,Centro,2026-04-21,18,86.66,1559.88,3,Benessere e cura persona
+C0196,Nord-Est,2025-03-11,9,63.73,573.57,14,Pulizie domestiche
+C0197,Nord-Ovest,2026-05-07,2,41.94,83.88,6,Assistenza tecnica
+C0198,Nord-Ovest,2024-12-17,1,30.29,30.29,105,Assistenza tecnica
+C0199,Nord-Est,2025-08-17,7,39.09,273.63,33,Consegne a domicilio
+C0200,Nord-Est,2025-10-28,8,34.02,272.16,23,Assistenza tecnica
+C0201,Centro,2025-01-16,4,40.86,163.44,85,Consegne a domicilio
+C0202,Nord-Ovest,2025-08-30,2,11.4,22.8,71,Consegne a domicilio
+C0203,Nord-Ovest,2026-04-24,1,52.59,52.59,8,Pulizie domestiche
+C0204,Nord-Ovest,2025-08-20,15,90.48,1357.2,1,Pulizie domestiche
+C0205,Nord-Ovest,2025-05-24,16,107.98,1727.68,13,Benessere e cura persona
+C0206,Nord-Est,2026-03-02,10,57.47,574.7,19,Consegne a domicilio
+C0207,Nord-Est,2025-10-03,12,71.1,853.2,1,Pulizie domestiche
+C0208,Sud,2025-01-23,4,44.17,176.68,91,Pulizie domestiche
+C0209,Centro,2026-03-30,16,75.24,1203.84,3,Pulizie domestiche
+C0210,Nord-Ovest,2026-05-27,1,72.38,72.38,7,Consegne a domicilio
+C0211,Centro,2025-04-29,9,44.13,397.17,150,Benessere e cura persona
+C0212,Nord-Ovest,2026-04-24,1,28.46,28.46,18,Pulizie domestiche
+C0213,Centro,2025-03-17,4,32.44,129.76,11,Assistenza tecnica
+C0214,Nord-Ovest,2024-12-14,10,54.93,549.3,156,Benessere e cura persona
+C0215,Centro,2026-01-29,5,56.29,281.45,76,Benessere e cura persona
+C0216,Nord-Ovest,2025-12-13,8,56.79,454.32,102,Pulizie domestiche
+C0217,Sud,2025-05-21,13,67.24,874.12,8,Benessere e cura persona
+C0218,Centro,2025-12-21,16,89.91,1438.56,8,Assistenza tecnica
+C0219,Nord-Est,2024-12-02,2,20.85,41.7,55,Consegne a domicilio
+C0220,Sud,2025-09-20,11,33.99,373.89,10,Consegne a domicilio
+C0221,Nord-Est,2026-02-28,7,50.36,352.52,29,Benessere e cura persona
+C0222,Nord-Ovest,2026-04-29,1,42.94,42.94,13,Consegne a domicilio
+C0223,Sud,2025-09-19,9,68.2,613.8,108,Assistenza tecnica
+C0224,Nord-Ovest,2025-08-17,1,14.86,14.86,79,Consegne a domicilio
+C0225,Isole,2025-10-25,8,55.92,447.36,14,Assistenza tecnica
+C0226,Nord-Est,2025-04-06,2,21.98,43.96,50,Consegne a domicilio
+C0227,Sud,2026-03-27,16,83.27,1332.32,8,Benessere e cura persona
+C0228,Nord-Est,2026-04-19,3,52.12,156.36,17,Pulizie domestiche
+C0229,Nord-Ovest,2025-08-04,10,45.5,455.0,80,Assistenza tecnica
+C0230,Nord-Est,2025-07-31,16,76.0,1216.0,14,Assistenza tecnica
+C0231,Sud,2025-04-13,17,81.73,1389.41,6,Benessere e cura persona
+C0232,Sud,2025-03-03,4,48.37,193.48,28,Pulizie domestiche
+C0233,Centro,2025-02-02,2,11.37,22.74,119,Consegne a domicilio
+C0234,Centro,2026-04-23,3,47.04,141.12,18,Pulizie domestiche
+C0235,Isole,2025-12-17,2,8.0,16.0,55,Benessere e cura persona
+C0236,Centro,2025-11-25,4,42.06,168.24,124,Pulizie domestiche
+C0237,Nord-Est,2025-06-21,6,42.43,254.58,22,Pulizie domestiche
+C0238,Isole,2025-08-08,8,59.05,472.4,107,Assistenza tecnica
+C0239,Nord-Ovest,2025-02-21,9,70.05,630.45,14,Pulizie domestiche
+C0240,Centro,2025-04-14,15,67.3,1009.5,7,Benessere e cura persona
+C0241,Nord-Ovest,2025-07-08,6,54.85,329.1,141,Benessere e cura persona
+C0242,Sud,2024-12-15,7,54.51,381.57,100,Assistenza tecnica
+C0243,Isole,2025-12-05,10,35.92,359.2,24,Consegne a domicilio
+C0244,Centro,2026-05-05,1,47.75,47.75,14,Consegne a domicilio
+C0245,Nord-Ovest,2026-04-22,2,25.93,51.86,9,Pulizie domestiche
+C0246,Centro,2026-01-24,1,12.63,12.63,48,Benessere e cura persona
+C0247,Centro,2026-04-24,2,49.94,99.88,9,Pulizie domestiche
+C0248,Sud,2026-03-10,9,63.69,573.21,35,Assistenza tecnica
+C0249,Nord-Est,2025-02-27,6,45.42,272.52,16,Consegne a domicilio
+C0250,Sud,2025-06-26,6,60.48,362.88,6,Pulizie domestiche
+C0251,Sud,2025-05-26,6,60.99,365.94,122,Pulizie domestiche
+C0252,Nord-Ovest,2025-06-12,3,11.54,34.62,121,Consegne a domicilio
+C0253,Nord-Ovest,2026-02-21,9,57.3,515.7,34,Consegne a domicilio
+C0254,Sud,2025-12-30,7,38.72,271.04,9,Consegne a domicilio
+C0255,Centro,2026-01-17,7,49.33,345.31,10,Consegne a domicilio
+C0256,Nord-Est,2024-08-20,6,54.52,327.12,167,Benessere e cura persona
+C0257,Centro,2025-06-25,10,64.95,649.5,82,Benessere e cura persona
+C0258,Nord-Est,2025-04-28,18,91.07,1639.26,11,Benessere e cura persona
+C0259,Nord-Est,2025-01-04,16,90.47,1447.52,5,Consegne a domicilio
+C0260,Nord-Ovest,2026-04-26,2,62.68,125.36,11,Assistenza tecnica
+C0261,Nord-Est,2025-11-03,7,80.24,561.68,13,Pulizie domestiche
+C0262,Nord-Est,2025-09-21,7,64.99,454.93,109,Pulizie domestiche
+C0263,Sud,2026-01-09,9,34.67,312.03,11,Assistenza tecnica
+C0264,Sud,2025-10-18,14,91.93,1287.02,14,Pulizie domestiche
+C0265,Centro,2026-03-10,4,21.01,84.04,71,Benessere e cura persona
+C0266,Sud,2025-03-10,12,102.74,1232.88,8,Pulizie domestiche
+C0267,Nord-Ovest,2025-05-30,8,38.07,304.56,9,Consegne a domicilio
+C0268,Centro,2025-04-17,17,94.78,1611.26,3,Assistenza tecnica
+C0269,Nord-Ovest,2025-12-26,18,78.72,1416.96,13,Benessere e cura persona
+C0270,Nord-Ovest,2025-02-08,20,105.52,2110.4,10,Pulizie domestiche
+C0271,Nord-Ovest,2026-03-12,23,99.93,2298.39,10,Pulizie domestiche
+C0272,Centro,2025-08-28,15,81.86,1227.9,15,Pulizie domestiche
+C0273,Centro,2025-02-13,20,87.72,1754.4,3,Consegne a domicilio
+C0274,Sud,2026-05-08,3,52.86,158.58,14,Pulizie domestiche
+C0275,Nord-Est,2024-10-27,6,38.85,233.1,153,Assistenza tecnica
+C0276,Nord-Ovest,2025-04-21,8,41.33,330.64,8,Consegne a domicilio
+C0277,Nord-Ovest,2025-02-15,2,32.02,64.04,20,Consegne a domicilio
+C0278,Centro,2026-05-12,2,28.31,56.62,10,Pulizie domestiche
+C0279,Nord-Ovest,2025-08-28,2,19.45,38.9,92,Consegne a domicilio
+C0280,Centro,2025-11-05,2,15.03,30.06,129,Pulizie domestiche
+C0281,Isole,2025-05-27,18,83.42,1501.56,12,Consegne a domicilio
+C0282,Nord-Ovest,2026-02-26,8,60.4,483.2,29,Assistenza tecnica
+C0283,Nord-Est,2025-01-28,12,44.86,538.32,29,Benessere e cura persona
+C0284,Nord-Ovest,2026-01-13,6,45.68,274.08,25,Benessere e cura persona
+C0285,Nord-Ovest,2026-04-28,2,29.56,59.12,10,Pulizie domestiche
+C0286,Nord-Ovest,2025-10-06,4,42.88,171.52,19,Pulizie domestiche
+C0287,Sud,2025-06-25,16,51.09,817.44,4,Pulizie domestiche
+C0288,Nord-Ovest,2024-12-27,12,30.34,364.08,32,Pulizie domestiche
+C0289,Centro,2026-04-28,4,50.4,201.6,7,Benessere e cura persona
+C0290,Centro,2026-02-20,17,96.66,1643.22,8,Pulizie domestiche
+C0291,Isole,2025-01-14,3,11.13,33.39,112,Consegne a domicilio
+C0292,Sud,2025-02-11,14,84.66,1185.24,3,Assistenza tecnica
+C0293,Nord-Est,2025-03-26,1,16.23,16.23,75,Assistenza tecnica
+C0294,Nord-Ovest,2025-10-29,13,95.68,1243.84,8,Consegne a domicilio
+C0295,Nord-Ovest,2025-11-27,1,14.88,14.88,67,Consegne a domicilio
+C0296,Nord-Ovest,2025-09-09,2,20.49,40.98,69,Consegne a domicilio
+C0297,Nord-Est,2025-08-30,2,27.99,55.98,52,Consegne a domicilio
+C0298,Centro,2025-01-18,8,60.75,486.0,97,Consegne a domicilio
+C0299,Isole,2024-11-24,4,52.52,210.08,75,Assistenza tecnica
+C0300,Sud,2025-03-22,6,26.79,160.74,163,Benessere e cura persona
+C0301,Sud,2025-05-01,2,47.19,94.38,154,Assistenza tecnica
+C0302,Sud,2026-01-09,19,102.98,1956.62,14,Pulizie domestiche
+C0303,Centro,2026-06-20,1,52.41,52.41,10,Assistenza tecnica
+C0304,Nord-Ovest,2026-06-06,3,31.02,93.06,9,Pulizie domestiche
+C0305,Nord-Est,2025-07-07,1,21.75,21.75,41,Benessere e cura persona
+C0306,Nord-Est,2025-11-13,11,39.91,439.01,31,Consegne a domicilio
+C0307,Nord-Ovest,2025-09-13,8,41.16,329.28,30,Benessere e cura persona
+C0308,Nord-Est,2025-07-16,3,40.36,121.08,131,Consegne a domicilio
+C0309,Nord-Ovest,2025-12-05,9,29.46,265.14,28,Benessere e cura persona
+C0310,Nord-Ovest,2026-05-29,15,64.36,965.4,1,Assistenza tecnica
+C0311,Nord-Ovest,2025-08-06,7,48.17,337.19,11,Consegne a domicilio
+C0312,Nord-Ovest,2025-01-23,7,43.12,301.84,30,Assistenza tecnica
+C0313,Sud,2025-08-23,6,34.48,206.88,34,Benessere e cura persona
+C0314,Nord-Ovest,2025-06-14,8,47.84,382.72,13,Consegne a domicilio
+C0315,Centro,2026-04-12,8,40.24,321.92,23,Consegne a domicilio
+C0316,Centro,2025-05-30,5,31.9,159.5,28,Pulizie domestiche
+C0317,Nord-Est,2025-10-23,10,24.29,242.9,32,Pulizie domestiche
+C0318,Nord-Ovest,2026-01-24,7,56.6,396.2,73,Pulizie domestiche
+C0319,Centro,2025-04-30,8,29.03,232.24,9,Pulizie domestiche
+C0320,Nord-Est,2025-10-13,1,15.72,15.72,70,Consegne a domicilio
+C0321,Centro,2025-05-14,1,17.13,17.13,105,Benessere e cura persona
+C0322,Sud,2026-06-09,2,48.85,97.7,14,Benessere e cura persona
+C0323,Nord-Est,2026-01-06,11,33.46,368.06,7,Pulizie domestiche
+C0324,Nord-Ovest,2026-04-18,3,27.94,83.82,16,Pulizie domestiche
+C0325,Nord-Est,2025-04-26,3,20.54,61.62,53,Benessere e cura persona
+C0326,Nord-Ovest,2025-03-28,6,53.46,320.76,150,Consegne a domicilio
+C0327,Centro,2026-01-26,7,50.94,356.58,72,Consegne a domicilio
+C0328,Isole,2026-04-14,5,23.68,118.4,19,Consegne a domicilio
+C0329,Centro,2025-02-04,5,56.93,284.65,149,Assistenza tecnica
+C0330,Nord-Ovest,2025-02-14,10,43.54,435.4,24,Benessere e cura persona
+C0331,Centro,2025-11-14,2,69.09,138.18,122,Benessere e cura persona
+C0332,Nord-Ovest,2025-09-01,6,35.35,212.1,6,Assistenza tecnica
+C0333,Sud,2025-05-09,7,53.4,373.8,86,Assistenza tecnica
+C0334,Nord-Est,2025-08-23,3,18.04,54.12,125,Consegne a domicilio
+C0335,Nord-Ovest,2025-04-13,12,92.55,1110.6,3,Pulizie domestiche
+C0336,Nord-Ovest,2026-04-27,3,27.09,81.27,15,Consegne a domicilio
+C0337,Nord-Ovest,2026-02-02,16,102.54,1640.64,13,Benessere e cura persona
+C0338,Nord-Ovest,2025-07-03,6,65.27,391.62,109,Assistenza tecnica
+C0339,Nord-Ovest,2025-01-28,15,81.45,1221.75,12,Benessere e cura persona
+C0340,Isole,2024-11-27,1,21.76,21.76,53,Benessere e cura persona
+C0341,Nord-Est,2025-10-30,23,68.5,1575.5,6,Consegne a domicilio
+C0342,Centro,2025-10-31,3,14.52,43.56,96,Consegne a domicilio
+C0343,Nord-Est,2025-12-19,7,53.38,373.66,122,Consegne a domicilio
+C0344,Isole,2026-05-04,1,46.62,46.62,16,Consegne a domicilio
+C0345,Sud,2025-03-31,7,30.62,214.34,93,Assistenza tecnica
+C0346,Nord-Est,2024-12-09,6,46.63,279.78,131,Consegne a domicilio
+C0347,Centro,2025-04-13,1,15.31,15.31,93,Pulizie domestiche
+C0348,Nord-Est,2025-09-07,9,37.69,339.21,20,Pulizie domestiche
+C0349,Sud,2026-04-18,2,55.48,110.96,18,Assistenza tecnica
+C0350,Centro,2025-08-02,16,64.27,1028.32,1,Benessere e cura persona
+C0351,Nord-Est,2026-05-26,2,30.01,60.02,11,Assistenza tecnica
+C0352,Centro,2026-04-15,23,58.93,1355.39,8,Pulizie domestiche
+C0353,Nord-Ovest,2026-05-11,1,39.08,39.08,3,Assistenza tecnica
+C0354,Centro,2026-05-31,2,67.83,135.66,13,Consegne a domicilio
+C0355,Sud,2025-05-18,9,50.2,451.8,5,Benessere e cura persona
+C0356,Centro,2026-05-31,1,52.69,52.69,18,Pulizie domestiche
+C0357,Centro,2025-08-11,5,51.52,257.6,138,Consegne a domicilio
+C0358,Isole,2025-08-24,8,33.94,271.52,163,Pulizie domestiche
+C0359,Isole,2026-05-09,1,37.05,37.05,2,Pulizie domestiche
+C0360,Nord-Ovest,2026-05-25,2,33.71,67.42,20,Assistenza tecnica
+C0361,Nord-Ovest,2025-09-09,2,18.19,36.38,74,Consegne a domicilio
+C0362,Sud,2025-01-19,15,63.37,950.55,14,Consegne a domicilio
+C0363,Centro,2025-05-02,19,64.47,1224.93,2,Benessere e cura persona
+C0364,Nord-Ovest,2025-10-22,16,79.17,1266.72,3,Pulizie domestiche
+C0365,Centro,2025-01-10,8,34.26,274.08,166,Benessere e cura persona
+C0366,Nord-Ovest,2024-12-18,7,44.51,311.57,26,Consegne a domicilio
+C0367,Isole,2025-07-15,9,40.71,366.39,135,Consegne a domicilio
+C0368,Nord-Est,2025-01-17,6,63.19,379.14,161,Assistenza tecnica
+C0369,Nord-Ovest,2025-11-19,11,60.14,661.54,9,Pulizie domestiche
+C0370,Centro,2024-10-07,1,14.11,14.11,94,Consegne a domicilio
+C0371,Nord-Ovest,2025-08-23,5,37.38,186.9,75,Pulizie domestiche
+C0372,Nord-Ovest,2025-02-10,10,34.66,346.6,17,Assistenza tecnica
+C0373,Sud,2025-03-17,7,42.58,298.06,34,Consegne a domicilio
+C0374,Nord-Est,2025-11-23,10,44.38,443.8,19,Consegne a domicilio
+C0375,Nord-Ovest,2025-10-08,17,68.18,1159.06,15,Pulizie domestiche
+C0376,Isole,2025-10-16,16,48.45,775.2,12,Benessere e cura persona
+C0377,Nord-Est,2025-05-08,3,24.06,72.18,127,Consegne a domicilio
+C0378,Centro,2025-02-20,9,50.12,451.08,34,Pulizie domestiche
+C0379,Nord-Ovest,2025-04-02,8,44.19,353.52,16,Assistenza tecnica
+C0380,Nord-Ovest,2025-02-17,6,46.07,276.42,147,Pulizie domestiche
+C0381,Sud,2026-06-08,1,39.68,39.68,9,Consegne a domicilio
+C0382,Centro,2025-02-27,2,15.95,31.9,95,Assistenza tecnica
+C0383,Sud,2024-08-01,3,55.72,167.16,165,Assistenza tecnica
+C0384,Nord-Ovest,2024-12-22,10,26.38,263.8,20,Pulizie domestiche
+C0385,Nord-Ovest,2025-02-10,9,41.94,377.46,26,Consegne a domicilio
+C0386,Isole,2025-12-27,3,22.66,67.98,60,Consegne a domicilio
+C0387,Nord-Ovest,2025-03-16,6,24.71,148.26,110,Consegne a domicilio
+C0388,Nord-Ovest,2025-07-01,3,13.6,40.8,124,Consegne a domicilio
+C0389,Centro,2026-03-24,19,108.38,2059.22,7,Benessere e cura persona
+C0390,Isole,2024-11-09,3,18.29,54.87,129,Consegne a domicilio
+C0391,Nord-Ovest,2024-12-20,8,56.94,455.52,87,Assistenza tecnica
+C0392,Sud,2026-03-01,15,107.17,1607.55,8,Pulizie domestiche
+C0393,Centro,2026-06-17,1,45.13,45.13,9,Benessere e cura persona
+C0394,Centro,2025-10-27,4,25.55,102.2,89,Assistenza tecnica
+C0395,Nord-Est,2025-12-16,13,79.23,1029.99,15,Pulizie domestiche
+C0396,Sud,2025-06-17,8,39.61,316.88,14,Pulizie domestiche
+C0397,Sud,2025-05-14,8,41.7,333.6,151,Benessere e cura persona
+C0398,Sud,2025-11-19,9,30.82,277.38,5,Consegne a domicilio
+C0399,Nord-Est,2026-05-01,6,53.3,319.8,19,Benessere e cura persona
+C0400,Nord-Ovest,2025-06-12,8,40.33,322.64,29,Benessere e cura persona
+C0401,Nord-Ovest,2025-11-02,7,43.88,307.16,32,Assistenza tecnica
+C0402,Nord-Ovest,2024-12-13,1,12.03,12.03,54,Benessere e cura persona
+C0403,Nord-Est,2025-02-08,3,58.76,176.28,163,Consegne a domicilio
+C0404,Centro,2026-02-22,11,95.87,1054.57,8,Pulizie domestiche
+C0405,Sud,2025-06-21,2,18.51,37.02,66,Consegne a domicilio
+C0406,Centro,2025-12-29,1,19.0,19.0,77,Assistenza tecnica
+C0407,Sud,2026-01-30,9,50.2,451.8,31,Assistenza tecnica
+C0408,Centro,2025-10-20,1,16.67,16.67,80,Consegne a domicilio
+C0409,Centro,2025-06-26,11,91.8,1009.8,2,Benessere e cura persona
+C0410,Nord-Est,2025-01-03,1,23.36,23.36,51,Benessere e cura persona
+C0411,Nord-Est,2025-10-11,7,57.43,402.01,122,Pulizie domestiche
+C0412,Nord-Ovest,2025-03-25,7,44.36,310.52,166,Benessere e cura persona
+C0413,Nord-Est,2025-10-16,14,92.65,1297.1,12,Benessere e cura persona
+C0414,Nord-Est,2026-01-25,3,8.0,24.0,42,Consegne a domicilio
+C0415,Nord-Est,2025-02-23,19,80.24,1524.56,10,Pulizie domestiche
+C0416,Centro,2025-04-03,10,26.63,266.3,27,Consegne a domicilio
+C0417,Nord-Est,2025-03-28,16,67.11,1073.76,14,Benessere e cura persona
+C0418,Nord-Ovest,2025-08-14,9,58.79,529.11,167,Consegne a domicilio
+C0419,Centro,2025-02-25,7,35.09,245.63,21,Pulizie domestiche
+C0420,Nord-Est,2025-07-18,4,17.83,71.32,105,Assistenza tecnica
+C0421,Isole,2026-01-08,6,40.38,242.28,118,Consegne a domicilio
+C0422,Nord-Ovest,2025-07-20,12,52.29,627.48,14,Pulizie domestiche
+C0423,Sud,2025-05-20,11,73.72,810.92,13,Pulizie domestiche
+C0424,Centro,2025-11-05,22,85.85,1888.7,6,Pulizie domestiche
+C0425,Sud,2026-05-11,1,37.15,37.15,15,Benessere e cura persona
+C0426,Nord-Ovest,2026-01-23,9,35.57,320.13,122,Assistenza tecnica
+C0427,Centro,2025-04-14,7,43.31,303.17,26,Pulizie domestiche
+C0428,Centro,2024-10-28,2,14.33,28.66,81,Pulizie domestiche
+C0429,Centro,2025-11-17,17,83.67,1422.39,4,Consegne a domicilio
+C0430,Centro,2025-10-25,7,46.32,324.24,114,Pulizie domestiche
+C0431,Nord-Ovest,2024-11-01,4,11.3,45.2,66,Consegne a domicilio
+C0432,Nord-Ovest,2025-11-22,7,68.9,482.3,135,Assistenza tecnica
+C0433,Centro,2025-02-05,7,43.27,302.89,70,Assistenza tecnica
+C0434,Sud,2025-02-28,1,16.55,16.55,71,Consegne a domicilio
+C0435,Sud,2025-04-27,14,72.91,1020.74,12,Benessere e cura persona
+C0436,Nord-Est,2026-03-14,9,43.85,394.65,8,Assistenza tecnica
+C0437,Isole,2025-09-11,16,90.88,1454.08,12,Assistenza tecnica
+C0438,Sud,2026-05-02,1,71.57,71.57,16,Pulizie domestiche
+C0439,Nord-Est,2025-10-04,6,55.21,331.26,124,Consegne a domicilio
+C0440,Centro,2025-07-06,9,48.87,439.83,84,Assistenza tecnica
+C0441,Sud,2025-12-10,3,21.13,63.39,35,Benessere e cura persona
+C0442,Nord-Ovest,2025-09-05,18,84.85,1527.3,8,Benessere e cura persona
+C0443,Centro,2025-07-31,7,49.66,347.62,74,Consegne a domicilio
+C0444,Nord-Ovest,2026-01-23,9,42.12,379.08,7,Benessere e cura persona
+C0445,Nord-Est,2025-04-13,8,41.44,331.52,27,Consegne a domicilio
+C0446,Sud,2025-06-12,8,18.78,150.24,156,Consegne a domicilio
+C0447,Sud,2026-03-05,2,24.54,49.08,56,Consegne a domicilio
+C0448,Nord-Est,2026-05-31,2,46.36,92.72,4,Pulizie domestiche
+C0449,Sud,2025-10-10,15,99.95,1499.25,8,Pulizie domestiche
+C0450,Nord-Ovest,2026-05-26,3,52.92,158.76,14,Assistenza tecnica
+C0451,Centro,2025-11-20,14,64.31,900.34,2,Assistenza tecnica
+C0452,Centro,2024-11-26,2,18.51,37.02,116,Consegne a domicilio
+C0453,Nord-Ovest,2025-01-12,9,35.3,317.7,125,Consegne a domicilio
+C0454,Nord-Ovest,2026-03-03,17,93.75,1593.75,2,Benessere e cura persona
+C0455,Nord-Est,2025-10-04,11,75.96,835.56,7,Benessere e cura persona
+C0456,Centro,2025-06-25,11,44.18,485.98,27,Consegne a domicilio
+C0457,Sud,2024-12-28,2,17.14,34.28,78,Pulizie domestiche
+C0458,Nord-Est,2025-03-09,9,40.43,363.87,24,Pulizie domestiche
+C0459,Sud,2025-03-19,4,26.27,105.08,103,Pulizie domestiche
+C0460,Centro,2025-01-21,6,34.57,207.42,97,Consegne a domicilio
+C0461,Centro,2026-06-11,2,19.13,38.26,7,Pulizie domestiche
+C0462,Centro,2025-11-01,17,67.69,1150.73,5,Benessere e cura persona
+C0463,Centro,2025-04-23,3,21.89,65.67,39,Consegne a domicilio
+C0464,Centro,2025-08-13,7,45.74,320.18,20,Assistenza tecnica
+C0465,Sud,2026-06-13,3,46.58,139.74,4,Assistenza tecnica
+C0466,Centro,2026-01-23,9,60.45,544.05,113,Benessere e cura persona
+C0467,Centro,2025-10-27,3,68.52,205.56,114,Pulizie domestiche
+C0468,Isole,2024-12-06,1,21.86,21.86,108,Assistenza tecnica
+C0469,Isole,2025-09-17,14,106.01,1484.14,8,Pulizie domestiche
+C0470,Centro,2026-06-08,2,49.69,99.38,18,Pulizie domestiche
+C0471,Nord-Est,2026-03-28,10,43.59,435.9,35,Consegne a domicilio
+C0472,Centro,2026-02-03,8,42.86,342.88,17,Benessere e cura persona
+C0473,Nord-Est,2025-05-28,18,93.33,1679.94,12,Consegne a domicilio
+C0474,Nord-Ovest,2025-05-28,16,84.58,1353.28,8,Pulizie domestiche
+C0475,Nord-Est,2025-01-18,12,37.81,453.72,22,Benessere e cura persona
+C0476,Centro,2025-02-01,8,60.7,485.6,17,Assistenza tecnica
+C0477,Nord-Ovest,2025-08-20,9,35.61,320.49,10,Consegne a domicilio
+C0478,Sud,2026-05-08,3,48.83,146.49,3,Assistenza tecnica
+C0479,Nord-Ovest,2024-11-06,7,46.01,322.07,164,Assistenza tecnica
+C0480,Centro,2025-06-29,7,36.45,255.15,8,Consegne a domicilio
+C0481,Sud,2025-12-31,10,39.08,390.8,20,Consegne a domicilio
+C0482,Sud,2025-06-08,9,35.23,317.07,20,Benessere e cura persona
+C0483,Centro,2026-04-28,2,52.21,104.42,6,Assistenza tecnica
+C0484,Nord-Ovest,2025-07-18,9,36.05,324.45,15,Pulizie domestiche
+C0485,Centro,2026-02-02,13,104.52,1358.76,4,Benessere e cura persona
+C0486,Nord-Ovest,2026-02-16,10,64.5,645.0,19,Benessere e cura persona
+C0487,Nord-Ovest,2025-05-23,7,37.07,259.49,15,Consegne a domicilio
+C0488,Centro,2025-07-06,7,32.27,225.89,16,Benessere e cura persona
+C0489,Sud,2026-05-10,2,50.77,101.54,13,Pulizie domestiche
+C0490,Sud,2026-04-30,2,70.45,140.9,2,Assistenza tecnica
+C0491,Nord-Est,2024-12-11,3,37.97,113.91,159,Benessere e cura persona
+C0492,Sud,2025-04-03,7,44.38,310.66,145,Consegne a domicilio
+C0493,Centro,2024-12-15,8,58.71,469.68,154,Consegne a domicilio
+C0494,Sud,2025-11-28,8,43.38,347.04,6,Pulizie domestiche
+C0495,Isole,2025-08-30,7,50.17,351.19,103,Consegne a domicilio
+C0496,Centro,2026-06-11,1,42.88,42.88,8,Consegne a domicilio
+C0497,Nord-Ovest,2025-05-06,9,50.65,455.85,14,Benessere e cura persona
+C0498,Nord-Est,2026-05-25,2,52.33,104.66,11,Consegne a domicilio
+C0499,Sud,2025-04-30,10,49.84,498.4,29,Pulizie domestiche
+C0500,Nord-Est,2026-05-11,1,45.17,45.17,10,Assistenza tecnica

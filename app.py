@@ -15,9 +15,10 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from clustering import (PESO_CATEGORIA_PREDEFINITO, VARIABILE_CATEGORICA,
-                        VARIABILI_NUMERICHE, confronta_con_profili_nascosti,
-                        confronto_preprocessing, prepara_variabili, segmenta,
-                        test_robustezza, valuta_k_stabilita)
+                        VARIABILI_NUMERICHE, assegna_nuovi_clienti,
+                        confronta_con_profili_nascosti, confronto_preprocessing,
+                        prepara_variabili, profili_segmenti, azione_marketing,
+                        segmenta, test_robustezza, valuta_k_stabilita)
 from genera_dati import N_CLIENTI_PREDEFINITO, SEED_PREDEFINITO, genera_clienti
 
 st.set_page_config(page_title="Segmentazione clientela", page_icon="📊",
@@ -29,6 +30,8 @@ ETICHETTE = {
     "giorni_ultima": "Giorni dall'ultima richiesta",
     "categoria_preferita": "Categoria preferita",
     "segmento": "Segmento",
+    "zona": "Zona",
+    "data_iscrizione": "Data di iscrizione",
 }
 
 COLORI = {
@@ -95,7 +98,8 @@ if origine == "Dati sintetici":
 else:
     file = st.sidebar.file_uploader("CSV con le colonne della traccia", type="csv")
     richieste = ["id_cliente", *VARIABILI_NUMERICHE, VARIABILE_CATEGORICA]
-    st.sidebar.caption("Colonne richieste: " + ", ".join(richieste))
+    st.sidebar.caption("Colonne richieste: " + ", ".join(richieste)
+                       + ". Facoltative (per i filtri): zona, data_iscrizione.")
     if file is None:
         st.info("Carica un file CSV dalla barra laterale per iniziare.")
         st.stop()
@@ -104,7 +108,8 @@ else:
     if mancanti:
         st.error("Nel file mancano le colonne: " + ", ".join(mancanti))
         st.stop()
-    dati = dati[richieste].dropna()
+    opzionali = [c for c in ("zona", "data_iscrizione") if c in dati.columns]
+    dati = dati[richieste + opzionali].dropna()
 
 st.sidebar.subheader("Modello")
 scelta_k = st.sidebar.radio(
@@ -133,6 +138,43 @@ ordine = list(profili["segmento"])
 mappa_colori = {s: colore(s, i) for i, s in enumerate(ordine)}
 
 # ---------------------------------------------------------------------------
+# Filtri interattivi: zona, periodo (data di iscrizione), categoria.
+# La segmentazione resta quella calcolata su tutti i clienti: i filtri cambiano
+# solo quali clienti vengono mostrati e riassunti.
+# ---------------------------------------------------------------------------
+st.sidebar.subheader("Filtri")
+maschera = pd.Series(True, index=clienti.index)
+if "zona" in clienti.columns:
+    zone = sorted(clienti["zona"].unique())
+    zone_sel = st.sidebar.multiselect("Zona", zone, default=zone)
+    maschera &= clienti["zona"].isin(zone_sel)
+if "data_iscrizione" in clienti.columns:
+    clienti["data_iscrizione"] = pd.to_datetime(clienti["data_iscrizione"])
+    d_min = clienti["data_iscrizione"].min().date()
+    d_max = clienti["data_iscrizione"].max().date()
+    periodo = st.sidebar.date_input("Periodo di iscrizione", (d_min, d_max),
+                                    min_value=d_min, max_value=d_max)
+    if len(periodo) == 2:
+        maschera &= clienti["data_iscrizione"].between(
+            pd.Timestamp(periodo[0]), pd.Timestamp(periodo[1]))
+categorie = sorted(clienti[VARIABILE_CATEGORICA].unique())
+cat_filtro = st.sidebar.multiselect("Categoria di servizio preferita", categorie,
+                                    default=categorie)
+maschera &= clienti[VARIABILE_CATEGORICA].isin(cat_filtro)
+vista = clienti[maschera]
+if vista.empty:
+    st.warning("Nessun cliente corrisponde ai filtri scelti. Allarga la selezione "
+               "nella barra laterale.")
+    st.stop()
+
+# Profili ricalcolati sui soli clienti filtrati (stessi nomi di segmento)
+_nomi = clienti.groupby("cluster")["segmento"].first()
+profili_vista = profili_segmenti(vista, vista["cluster"].to_numpy())
+profili_vista.insert(0, "segmento", profili_vista.index.map(_nomi))
+profili_vista["azione_marketing"] = profili_vista["segmento"].map(azione_marketing)
+profili_vista = profili_vista.sort_values("valore_6_mesi", ascending=False)
+
+# ---------------------------------------------------------------------------
 # Intestazione
 # ---------------------------------------------------------------------------
 st.title("📊 Segmentazione automatica della clientela")
@@ -140,15 +182,18 @@ st.caption("Prototipo di clustering non supervisionato (K-means) per "
            "un'azienda digitale di servizi on-demand · PW 28")
 
 c1, c2, c3, c4 = st.columns(4)
-c1.metric("Clienti analizzati", f"{len(clienti):,}".replace(",", "."))
+c1.metric("Clienti mostrati", f"{len(vista):,}".replace(",", "."),
+          delta=None if len(vista) == len(clienti)
+          else f"su {len(clienti)} totali", delta_color="off")
 c2.metric("Segmenti trovati (K)", ris["k"])
 c3.metric("Silhouette score", f"{ris['silhouette']:.3f}",
           help="Da -1 a 1: più è alto, più i gruppi sono compatti e separati.")
-c4.metric("Spesa media complessiva", f"€ {clienti['spesa_media'].mean():.2f}")
+c4.metric("Spesa media", f"€ {vista['spesa_media'].mean():.2f}")
 
-tab_seg, tab_prof, tab_k, tab_esplora, tab_dati, tab_rob = st.tabs(
+tab_seg, tab_prof, tab_k, tab_esplora, tab_nuovo, tab_dati, tab_rob = st.tabs(
     ["🗺️ Segmenti", "👥 Profili e azioni", "📈 Scelta di K",
-     "🔎 Esplora clienti", "🧾 Dati e validazione", "🧪 Analisi critica"])
+     "🔎 Esplora clienti", "➕ Nuovo cliente", "🧾 Dati e validazione",
+     "🧪 Analisi critica"])
 
 # ---------------------------------------------------------------------------
 # Tab 1: mappa dei segmenti
@@ -158,7 +203,7 @@ with tab_seg:
     with sx:
         var = ris["varianza_pca"]
         fig = px.scatter(
-            clienti, x="pca_1", y="pca_2", color="segmento",
+            vista, x="pca_1", y="pca_2", color="segmento",
             category_orders={"segmento": ordine},
             color_discrete_map=mappa_colori,
             hover_data={"id_cliente": True, "frequenza": True,
@@ -176,9 +221,9 @@ with tab_seg:
                     "due assi solo per poterle disegnare: clienti vicini hanno "
                     "comportamenti simili.")
     with dx:
-        fig = px.bar(profili, x="clienti", y="segmento", orientation="h",
+        fig = px.bar(profili_vista, x="clienti", y="segmento", orientation="h",
                      color="segmento", color_discrete_map=mappa_colori,
-                     text=profili["quota_%"].map(lambda q: f"{q:.0f}%"),
+                     text=profili_vista["quota_%"].map(lambda q: f"{q:.0f}%"),
                      labels={"clienti": "Clienti", "segmento": ""},
                      title="Dimensione dei segmenti")
         fig.update_layout(showlegend=False, height=480,
@@ -189,7 +234,7 @@ with tab_seg:
     st.subheader("Confronto tra segmenti")
     var_sel = st.selectbox("Variabile", VARIABILI_NUMERICHE,
                            format_func=ETICHETTE.get)
-    fig = px.box(clienti, x="segmento", y=var_sel, color="segmento",
+    fig = px.box(vista, x="segmento", y=var_sel, color="segmento",
                  category_orders={"segmento": ordine},
                  color_discrete_map=mappa_colori, labels=ETICHETTE, points=False)
     fig.update_layout(showlegend=False, height=380, xaxis_title="")
@@ -200,7 +245,7 @@ with tab_seg:
 # ---------------------------------------------------------------------------
 with tab_prof:
     st.subheader("Profilo medio di ogni segmento")
-    tabella = profili[["segmento", "clienti", "quota_%", "frequenza",
+    tabella = profili_vista[["segmento", "clienti", "quota_%", "frequenza",
                        "spesa_media", "giorni_ultima", "valore_6_mesi",
                        "categoria_principale"]]
     st.dataframe(
@@ -217,7 +262,7 @@ with tab_prof:
         })
 
     st.subheader("Categorie preferite per segmento")
-    quota_cat = (clienti.groupby("segmento")[VARIABILE_CATEGORICA]
+    quota_cat = (vista.groupby("segmento")[VARIABILE_CATEGORICA]
                  .value_counts(normalize=True).mul(100).rename("quota")
                  .reset_index())
     fig = px.bar(quota_cat, x="segmento", y="quota", color=VARIABILE_CATEGORICA,
@@ -228,7 +273,7 @@ with tab_prof:
     st.plotly_chart(fig, width="stretch")
 
     st.subheader("🎯 Azioni di marketing consigliate")
-    for _, riga in profili.iterrows():
+    for _, riga in profili_vista.iterrows():
         with st.container(border=True):
             st.markdown(f"**{riga['segmento']}** · {int(riga['clienti'])} clienti "
                         f"({riga['quota_%']:.0f}%) · categoria principale: "
@@ -291,19 +336,71 @@ with tab_k:
 # Tab 4: esplora i clienti
 # ---------------------------------------------------------------------------
 with tab_esplora:
-    sx, dx = st.columns(2)
-    seg_sel = sx.multiselect("Segmenti", ordine, default=ordine)
-    cat_sel = dx.multiselect("Categorie", sorted(clienti[VARIABILE_CATEGORICA].unique()),
-                             default=sorted(clienti[VARIABILE_CATEGORICA].unique()))
-    filtrati = clienti[clienti["segmento"].isin(seg_sel)
-                       & clienti[VARIABILE_CATEGORICA].isin(cat_sel)]
-    colonne = ["id_cliente", "segmento", *VARIABILI_NUMERICHE, VARIABILE_CATEGORICA]
-    st.write(f"{len(filtrati)} clienti selezionati")
+    seg_sel = st.multiselect("Segmenti", ordine, default=ordine)
+    filtrati = vista[vista["segmento"].isin(seg_sel)]
+    extra = [c for c in ("zona", "data_iscrizione") if c in filtrati.columns]
+    colonne = ["id_cliente", "segmento", *extra, *VARIABILI_NUMERICHE,
+               VARIABILE_CATEGORICA]
+    st.write(f"{len(filtrati)} clienti selezionati (filtri di zona, periodo e "
+             "categoria nella barra laterale)")
     st.dataframe(filtrati[colonne], hide_index=True, width="stretch",
                  column_config={k_: v for k_, v in ETICHETTE.items()})
     st.download_button("⬇️ Scarica la selezione (CSV)",
                        filtrati[colonne].to_csv(index=False).encode("utf-8"),
                        "clienti_segmentati.csv", "text/csv")
+
+# ---------------------------------------------------------------------------
+# Tab 6: nuovo cliente
+# ---------------------------------------------------------------------------
+with tab_nuovo:
+    st.markdown("Inserisci i dati di un nuovo cliente per sapere a quale segmento "
+                "appartiene. Il modello non viene riaddestrato: il cliente viene "
+                "assegnato al segmento con il centro più vicino.")
+    categorie_tutte = sorted(clienti[VARIABILE_CATEGORICA].unique())
+    with st.form("nuovo_cliente"):
+        a, b = st.columns(2)
+        freq_n = a.number_input("Richieste negli ultimi 6 mesi", 0, 100, 8)
+        spesa_n = b.number_input("Spesa media per richiesta (€)", 1.0, 1000.0, 45.0)
+        a, b = st.columns(2)
+        giorni_n = a.number_input("Giorni dall'ultima richiesta", 0, 730, 20)
+        cat_n = b.selectbox("Categoria preferita", categorie_tutte)
+        invia = st.form_submit_button("Trova il segmento")
+    if invia:
+        nuovo = pd.DataFrame([{"frequenza": freq_n, "spesa_media": spesa_n,
+                               "giorni_ultima": giorni_n,
+                               VARIABILE_CATEGORICA: cat_n}])
+        esito = assegna_nuovi_clienti(dati, ris, nuovo, peso, usa_log)
+        st.success(f"Segmento assegnato: **{esito.loc[0, 'segmento']}**")
+        st.write(esito.loc[0, "azione_marketing"])
+        st.caption("Per confronto, il profilo medio di quel segmento:")
+        st.dataframe(profili[profili["segmento"] == esito.loc[0, "segmento"]]
+                     [["segmento", "clienti", "frequenza", "spesa_media",
+                       "giorni_ultima", "categoria_principale"]],
+                     hide_index=True, width="stretch")
+
+    st.subheader("Più clienti da file")
+    file_n = st.file_uploader("CSV con le colonne frequenza, spesa_media, "
+                              "giorni_ultima, categoria_preferita", type="csv",
+                              key="csv_nuovi")
+    if file_n is not None:
+        nuovi = pd.read_csv(file_n)
+        richieste_n = [*VARIABILI_NUMERICHE, VARIABILE_CATEGORICA]
+        mancanti_n = [c for c in richieste_n if c not in nuovi.columns]
+        sconosciute = (set(nuovi[VARIABILE_CATEGORICA].dropna())
+                       - set(categorie_tutte)) if not mancanti_n else set()
+        if mancanti_n:
+            st.error("Nel file mancano le colonne: " + ", ".join(mancanti_n))
+        elif sconosciute:
+            st.error("Categorie non presenti nei dati: " + ", ".join(sorted(sconosciute)))
+        else:
+            nuovi = nuovi.dropna(subset=richieste_n)
+            esiti = assegna_nuovi_clienti(dati, ris, nuovi, peso, usa_log)
+            st.dataframe(esiti.drop(columns="azione_marketing"),
+                         hide_index=True, width="stretch")
+            st.download_button("⬇️ Scarica i risultati (CSV)",
+                               esiti.drop(columns="azione_marketing")
+                               .to_csv(index=False).encode("utf-8"),
+                               "nuovi_clienti_segmentati.csv", "text/csv")
 
 # ---------------------------------------------------------------------------
 # Tab 5: dati e validazione

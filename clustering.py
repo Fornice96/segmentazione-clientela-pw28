@@ -280,6 +280,46 @@ def segmenta(df: pd.DataFrame, k: int | None = None,
     }
 
 
+# ---------------------------------------------------------------------------
+# Assegnazione di nuovi clienti a un segmento
+# ---------------------------------------------------------------------------
+def assegna_nuovi_clienti(df: pd.DataFrame, ris: dict, nuovi: pd.DataFrame,
+                          peso_categoria: float = PESO_CATEGORIA_PREDEFINITO,
+                          usa_log: bool = True, seed: int = SEED) -> pd.DataFrame:
+    """Assegna a un segmento i clienti in `nuovi` (colonne: le tre variabili
+    numeriche e la categoria preferita), senza rifare la segmentazione.
+
+    Il modello viene ricostruito con gli stessi parametri usati da segmenta()
+    sui clienti esistenti (df, K = ris["k"]); ai nuovi clienti si applicano le
+    stesse trasformazioni (logaritmo, standardizzazione con media e deviazione
+    standard dei clienti esistenti, one-hot) e poi si cerca il centro più vicino.
+    Restituisce `nuovi` con le colonne segmento e azione_marketing.
+    """
+    valori = df[VARIABILI_NUMERICHE]
+    scaler = StandardScaler().fit(np.log1p(valori) if usa_log else valori)
+    nuovi_num = nuovi[VARIABILI_NUMERICHE]
+    parti_x = [scaler.transform(np.log1p(nuovi_num) if usa_log else nuovi_num)]
+    parti_old = [scaler.transform(np.log1p(valori) if usa_log else valori)]
+    if peso_categoria > 0:
+        categorie = sorted(df[VARIABILE_CATEGORICA].unique())
+        for dati, parti in ((nuovi, parti_x), (df, parti_old)):
+            one_hot = np.array([[float(c == cat) for cat in categorie]
+                                for c in dati[VARIABILE_CATEGORICA]])
+            parti.append(one_hot * peso_categoria)
+    X_nuovi, X_esistenti = np.hstack(parti_x), np.hstack(parti_old)
+
+    modello = KMeans(n_clusters=ris["k"], n_init=10, random_state=seed)
+    etichette = modello.fit_predict(X_esistenti)
+    nomi = (ris["clienti"].assign(_c=etichette).groupby("_c")["segmento"]
+            .first())
+    assegnati = modello.predict(X_nuovi)
+
+    risultato = nuovi.copy()
+    risultato["segmento"] = [nomi[c] for c in assegnati]
+    risultato["azione_marketing"] = risultato["segmento"].map(azione_marketing)
+    return risultato
+
+
 def confronta_con_profili_nascosti(clienti: pd.DataFrame,
                                    profili_nascosti: pd.DataFrame):
     """Validazione: quanto i segmenti trovati coincidono con i profili usati
