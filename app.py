@@ -17,7 +17,7 @@ import streamlit as st
 from clustering import (PESO_CATEGORIA_PREDEFINITO, VARIABILE_CATEGORICA,
                         VARIABILI_NUMERICHE, assegna_nuovi_clienti,
                         confronta_con_profili_nascosti, confronto_preprocessing,
-                        prepara_variabili, profili_segmenti, azione_marketing,
+                        prepara_variabili, pulisci_dati, profili_segmenti, azione_marketing,
                         segmenta, test_robustezza, valuta_k_stabilita)
 from genera_dati import N_CLIENTI_PREDEFINITO, SEED_PREDEFINITO, genera_clienti
 
@@ -109,7 +109,13 @@ else:
         st.error("Nel file mancano le colonne: " + ", ".join(mancanti))
         st.stop()
     opzionali = [c for c in ("zona", "data_iscrizione") if c in dati.columns]
-    dati = dati[richieste + opzionali].dropna()
+    righe_prima = len(dati)
+    dati = pulisci_dati(dati[richieste + opzionali])
+    if len(dati) != righe_prima:
+        st.sidebar.info(f"Pulizia dei dati: {righe_prima - len(dati)} righe "
+                        "rimosse (duplicati o senza codice cliente). I valori "
+                        "mancanti sono stati sostituiti con mediana o categoria "
+                        "più frequente.")
 
 st.sidebar.subheader("Modello")
 scelta_k = st.sidebar.radio(

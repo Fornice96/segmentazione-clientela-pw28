@@ -67,6 +67,32 @@ AZIONI_MARKETING = {
 
 
 # ---------------------------------------------------------------------------
+# 0. Pulizia di base dei dati
+# ---------------------------------------------------------------------------
+def pulisci_dati(df: pd.DataFrame) -> pd.DataFrame:
+    """Pulizia di base prima del clustering.
+
+    - elimina i clienti duplicati (stesso id_cliente) o senza codice;
+    - converte le variabili numeriche in numeri (testo non valido diventa mancante);
+    - considera mancanti i valori impossibili (valori negativi);
+    - sostituisce i valori numerici mancanti con la mediana della colonna e la
+      categoria mancante con la categoria più frequente.
+
+    Su dati già puliti (come quelli del generatore) restituisce gli stessi dati.
+    """
+    df = df.dropna(subset=["id_cliente"]).drop_duplicates(subset="id_cliente").copy()
+    for col in VARIABILI_NUMERICHE:
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+        df.loc[df[col] < 0, col] = np.nan
+        if df[col].isna().any():
+            df[col] = df[col].fillna(df[col].median())
+    if df[VARIABILE_CATEGORICA].isna().any():
+        df[VARIABILE_CATEGORICA] = df[VARIABILE_CATEGORICA].fillna(
+            df[VARIABILE_CATEGORICA].mode().iloc[0])
+    return df.reset_index(drop=True)
+
+
+# ---------------------------------------------------------------------------
 # 1. Preparazione delle variabili
 # ---------------------------------------------------------------------------
 def prepara_variabili(df: pd.DataFrame,
@@ -251,6 +277,7 @@ def segmenta(df: pd.DataFrame, k: int | None = None,
 
     criterio: come scegliere K in automatico quando k non è indicato,
     "silhouette" (predefinito) oppure "stabilita"."""
+    df = pulisci_dati(df)
     X, nomi_colonne = prepara_variabili(df, peso_categoria, usa_log)
     valutazione = valuta_k(X, seed=seed)
     if criterio == "stabilita":
