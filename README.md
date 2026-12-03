@@ -19,7 +19,7 @@ Università Telematica Pegaso, A.A. 2026/2027.
 4. **Segmenta i clienti con K-means**, dà a ogni gruppo un nome leggibile e propone
    un'azione di marketing.
 5. **Mostra i risultati** in una dashboard Streamlit con filtri per zona, periodo di
-   iscrizione e categoria, e con una scheda per assegnare un nuovo cliente (da modulo o
+   iscrizione e categoria, con uno scatter su due caratteristiche a scelta e con una scheda per assegnare un nuovo cliente (da modulo o
    da file CSV) a un segmento. Verifica la qualità della
    segmentazione sui profili usati per generare i dati (Adjusted Rand Index).
 6. **Mette alla prova il metodo**: confronto con e senza trasformazione logaritmica,
@@ -51,11 +51,24 @@ Senza dashboard, dalla stessa cartella e con l'ambiente attivo:
 python3 genera_dati.py               # crea dati_clienti.csv e dati_clienti_profili_nascosti.csv
 python3 clustering.py                # stampa i risultati e crea risultati_segmentazione.csv
 python3 clustering.py --k 4          # come sopra, con K fissato a 4
-python3 clustering.py --robustezza   # analisi critica (circa 15 secondi)
+python3 clustering.py --robustezza   # analisi critica (circa 40 secondi)
 ```
 
 Con le impostazioni predefinite (500 clienti, seed 42) i tre file CSV risultano
-identici a quelli presenti nella repository.
+identici a quelli presenti nella repository. Dalla dashboard lo stesso test con il
+criterio della stabilità richiede qualche minuto.
+
+## File del progetto
+
+| File | Contenuto |
+|---|---|
+| `genera_dati.py` | Generatore di dati sintetici riproducibili (seed 42) |
+| `clustering.py` | Pipeline di segmentazione: pulizia, preparazione, scelta di K, K-means, profili, nuovi clienti, validazione |
+| `app.py` | Dashboard interattiva Streamlit (sette schede) |
+| `dati_clienti.csv` | Dataset generato (500 clienti) |
+| `dati_clienti_profili_nascosti.csv` | Profili usati nella generazione, solo per la validazione |
+| `risultati_segmentazione.csv` | Segmento assegnato a ogni cliente |
+| `requirements.txt` | Librerie Python necessarie |
 
 ## Riproducibilità
 
@@ -88,9 +101,10 @@ quanto rapidamente la qualità cala quando i profili si sovrappongono:
 
 Il criterio della stabilità regge circa il doppio: individua i cinque gruppi reali fino a
 una variabilità aumentata del 50 %, dove il silhouette ha già smesso di funzionare. Oltre
-quella soglia nessun criterio recupera i profili originari, ma la stabilità continua a dare
-risposte concordi tra loro, mentre il silhouette ne dà di erratiche (due, quattro o sei
-gruppi sugli stessi dati).
+quella soglia nessun criterio recupera i profili originari, ma fino a una variabilità
+doppia la stabilità continua a dare risposte in gran parte concordi tra loro (quasi sempre
+quattro gruppi), mentre il silhouette ne dà di erratiche (due, quattro o sei gruppi sugli
+stessi dati). Con variabilità 2,5 e 3 anche la stabilità diventa erratica.
 
 Senza trasformazione logaritmica, sui dati predefiniti il silhouette sceglie K = 2
 (ARI 0,23) pur avendo un valore più alto (0,44): un silhouette elevato non garantisce

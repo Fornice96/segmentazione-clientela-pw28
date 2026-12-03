@@ -267,6 +267,22 @@ with tab_seg:
                                  "categoryarray": ordine[::-1]})
         st.plotly_chart(fig, width="stretch")
 
+    st.subheader("Scatter su due caratteristiche")
+    a, b = st.columns(2)
+    x_var = a.selectbox("Asse X", VARIABILI_NUMERICHE, index=0,
+                        format_func=ETICHETTE.get)
+    y_var = b.selectbox("Asse Y", VARIABILI_NUMERICHE, index=2,
+                        format_func=ETICHETTE.get)
+    fig = px.scatter(vista, x=x_var, y=y_var, color="segmento",
+                     category_orders={"segmento": ordine},
+                     color_discrete_map=mappa_colori, labels=ETICHETTE,
+                     hover_data=["id_cliente", VARIABILE_CATEGORICA])
+    fig.update_traces(marker=dict(size=7, opacity=0.75))
+    fig.update_layout(legend_title_text="", height=420)
+    st.plotly_chart(fig, width="stretch")
+    st.caption("Ogni punto è un cliente, sulle due caratteristiche scelte. "
+               "Di default: frequenza e giorni dall'ultima richiesta.")
+
     st.subheader("Confronto tra segmenti")
     var_sel = st.selectbox("Variabile", VARIABILI_NUMERICHE,
                            format_func=ETICHETTE.get)
