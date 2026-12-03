@@ -25,6 +25,7 @@ from clustering import (
     VARIABILE_CATEGORICA,
     VARIABILI_NUMERICHE,
     analisi_robustezza,
+    associazione_segmenti,
     assegna_nuovi_clienti,
     azione_marketing,
     confronta_con_profili_nascosti,
@@ -282,6 +283,35 @@ with tab_seg:
     st.plotly_chart(fig, width="stretch")
     st.caption("Ogni punto è un cliente, sulle due caratteristiche scelte. "
                "Di default: frequenza e giorni dall'ultima richiesta.")
+
+    st.subheader("Segmenti per zona e per anzianità")
+    letture = {"zona": "Zona", "anzianita": "Anzianità (da data di iscrizione)"}
+    if "zona" not in vista.columns:
+        letture.pop("zona")
+    if "data_iscrizione" not in vista.columns:
+        letture.pop("anzianita")
+    if letture:
+        lettura = st.radio("Leggi i segmenti per", list(letture),
+                           format_func=letture.get, horizontal=True)
+        ass = associazione_segmenti(vista, lettura)
+        if ass is None:
+            st.info("Con i filtri scelti i clienti sono troppo pochi per il "
+                    "confronto.")
+        else:
+            tabella_ass, chi2, p_value, gdl, _ = ass
+            lungo = tabella_ass.reset_index().melt(
+                id_vars="segmento", var_name="gruppo", value_name="clienti")
+            fig = px.bar(lungo, x="segmento", y="clienti", color="gruppo",
+                         category_orders={"segmento": ordine},
+                         labels={"segmento": "", "gruppo": letture[lettura],
+                                 "clienti": "Clienti"})
+            fig.update_layout(height=380)
+            st.plotly_chart(fig, width="stretch")
+            st.caption(f"Test chi-quadro di indipendenza: χ² = {chi2:.1f}, "
+                       f"{gdl} gradi di libertà, p = {p_value:.3g}. Un p basso "
+                       "indica che i segmenti si distribuiscono in modo diverso "
+                       "tra i gruppi; con dati sintetici dipende da come sono "
+                       "stati generati, non da un fenomeno reale.")
 
     st.subheader("Confronto tra segmenti")
     var_sel = st.selectbox("Variabile", VARIABILI_NUMERICHE,

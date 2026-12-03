@@ -20,7 +20,8 @@ Università Telematica Pegaso, A.A. 2026/2027.
    un'azione di marketing.
 5. **Mostra i risultati** in una dashboard Streamlit con filtri per zona, periodo di
    iscrizione e categoria, con uno scatter su due caratteristiche a scelta e con una scheda per assegnare un nuovo cliente (da modulo o
-   da file CSV) a un segmento. Verifica la qualità della
+   da file CSV) a un segmento; un grafico a barre impilate legge i segmenti per zona
+   e per anzianità, con test chi-quadro. Verifica la qualità della
    segmentazione sui profili usati per generare i dati (Adjusted Rand Index).
 6. **Mette alla prova il metodo**: confronto con e senza trasformazione logaritmica,
    test di robustezza su dati con gruppi sempre meno netti e confronto fra i due
@@ -63,12 +64,12 @@ criterio della stabilità richiede qualche minuto.
 | File | Contenuto |
 |---|---|
 | `genera_dati.py` | Generatore di dati sintetici riproducibili (seed 42) |
-| `clustering.py` | Pipeline di segmentazione: pulizia, preparazione, scelta di K, K-means, profili, nuovi clienti, validazione |
+| `clustering.py` | Pipeline di segmentazione: pulizia, preparazione, scelta di K, K-means, profili, nuovi clienti, validazione, lettura dei segmenti per zona e anzianità (chi-quadro), scenari di riattivazione |
 | `app.py` | Dashboard interattiva Streamlit (sette schede) |
 | `dati_clienti.csv` | Dataset generato (500 clienti) |
 | `dati_clienti_profili_nascosti.csv` | Profili usati nella generazione, solo per la validazione |
 | `risultati_segmentazione.csv` | Segmento assegnato a ogni cliente |
-| `requirements.txt` | Librerie Python necessarie |
+| `requirements.txt` | Librerie Python necessarie (pandas, NumPy, scikit-learn, SciPy, Streamlit, Plotly) |
 
 ## Riproducibilità
 
@@ -112,7 +113,7 @@ da solo una segmentazione utile.
 
 ## Strumenti e uso dell'intelligenza artificiale
 
-Python, pandas, NumPy, scikit-learn, Streamlit, Plotly.
+Python, pandas, NumPy, SciPy, scikit-learn, Streamlit, Plotly.
 
 Il progetto è stato sviluppato con il supporto di un assistente di intelligenza
 artificiale (Claude, Anthropic), che ha contribuito alla scrittura e alla revisione del

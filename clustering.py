@@ -22,6 +22,7 @@ import argparse
 
 import numpy as np
 import pandas as pd
+from scipy.stats import chi2_contingency
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
 from sklearn.metrics import adjusted_rand_score, silhouette_score
@@ -428,6 +429,60 @@ def segmenta(df: pd.DataFrame, k: int | None = None,
 
 
 # ---------------------------------------------------------------------------
+# Letture aggiuntive dei segmenti: zona, anzianità, scenari di riattivazione
+# ---------------------------------------------------------------------------
+FASCE_ANZIANITA = [-1, 90, 180, 365, float("inf")]
+NOMI_FASCE = ["0-90 giorni", "91-180 giorni", "181-365 giorni", "oltre 365 giorni"]
+TASSI_RIATTIVAZIONE = (0.05, 0.10, 0.15, 0.20)
+SEGMENTO_A_RISCHIO = "A rischio di abbandono"
+
+
+def fascia_anzianita(df: pd.DataFrame) -> pd.Series:
+    """Divide i clienti in fasce di anzianità (giorni dall'iscrizione).
+
+    L'anzianità è misurata rispetto alla data di iscrizione più recente
+    presente nei dati. Le fasce sono 0-90, 91-180, 181-365 e oltre 365 giorni.
+    """
+    iscrizione = pd.to_datetime(df["data_iscrizione"])
+    giorni = (iscrizione.max() - iscrizione).dt.days
+    return pd.cut(giorni, FASCE_ANZIANITA, labels=NOMI_FASCE)
+
+
+def associazione_segmenti(df: pd.DataFrame, colonna: str):
+    """Tabella di contingenza segmento x colonna e test chi-quadro.
+
+    Parametri:
+        df: clienti con la colonna 'segmento'.
+        colonna: una colonna di df, oppure 'anzianita' (fasce di iscrizione).
+
+    Restituisce:
+        (tabella, chi2, p_value, gradi_di_liberta, frequenza_attesa_minima);
+        None se la tabella è troppo piccola per il test.
+    """
+    valori = fascia_anzianita(df) if colonna == "anzianita" else df[colonna]
+    tabella = pd.crosstab(df["segmento"], valori)
+    if tabella.shape[0] < 2 or tabella.shape[1] < 2:
+        return None
+    chi2, p, gdl, attese = chi2_contingency(tabella)
+    return tabella, chi2, p, gdl, attese.min()
+
+
+def scenari_riattivazione(clienti: pd.DataFrame,
+                          tassi=TASSI_RIATTIVAZIONE) -> pd.DataFrame:
+    """Valore recuperabile se una quota dei clienti a rischio torna attiva.
+
+    I tassi sono ipotesi, non misure. I clienti recuperati sono il numero
+    intero per difetto di (clienti a rischio x tasso); il valore è il loro
+    numero per l'importo totale medio dei clienti a rischio.
+    """
+    a_rischio = clienti[clienti["segmento"] == SEGMENTO_A_RISCHIO]
+    n, importo = len(a_rischio), a_rischio["importo_totale"].mean()
+    righe = [{"tasso_%": round(100 * t), "clienti_recuperati": int(n * t),
+              "valore_recuperato": int(n * t) * importo} for t in tassi]
+    return pd.DataFrame(righe)
+
+
+# ---------------------------------------------------------------------------
 # Assegnazione di nuovi clienti a un segmento
 # ---------------------------------------------------------------------------
 def assegna_nuovi_clienti(df: pd.DataFrame, ris: dict, nuovi: pd.DataFrame,
@@ -625,6 +680,16 @@ def main() -> None:
     print(f"\nK scelto: {ris['k']}  |  silhouette: {ris['silhouette']:.3f}")
     print("\nProfili dei segmenti:")
     print(ris["profili"].drop(columns="azione_marketing").to_string())
+
+    for colonna in ("zona", "anzianita"):
+        ass = associazione_segmenti(ris["clienti"], colonna)
+        if ass is not None:
+            print(f"\nSegmento x {colonna}:")
+            print(ass[0].to_string())
+            print(f"chi2 = {ass[1]:.2f}, gdl = {ass[3]}, p = {ass[2]:.3g}, "
+                  f"frequenza attesa minima = {ass[4]:.2f}")
+    print("\nScenari di riattivazione dei clienti a rischio (ipotesi):")
+    print(scenari_riattivazione(ris["clienti"]).round(0).to_string(index=False))
 
     try:
         nascosti = pd.read_csv("dati_clienti_profili_nascosti.csv")
