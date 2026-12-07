@@ -39,6 +39,10 @@ from clustering import (
 )
 from genera_dati import N_CLIENTI_PREDEFINITO, SEED_PREDEFINITO, genera_clienti
 
+# La traccia chiede da 3 a 5 segmenti: la scelta manuale resta in questo
+# intervallo; il confronto metodologico (scheda "Scelta di K") prova K da 2 a 8.
+K_TRACCIA_MIN, K_TRACCIA_MAX = 3, 5
+
 st.set_page_config(page_title="Segmentazione clientela", page_icon="📊",
                    layout="wide")
 
@@ -158,7 +162,7 @@ scelta_k = st.sidebar.radio(
 k = None
 criterio = "stabilita" if "stabilità" in scelta_k else "silhouette"
 if scelta_k == "Manuale":
-    k = st.sidebar.slider("K", K_MIN, K_MAX, K_ATTESO)
+    k = st.sidebar.slider("K", K_TRACCIA_MIN, K_TRACCIA_MAX, K_ATTESO)
 peso = st.sidebar.slider("Peso della categoria preferita", 0.0, 1.0,
                          PESO_CATEGORIA_PREDEFINITO, step=0.1,
                          help="0 = la categoria non influisce sui gruppi; "
